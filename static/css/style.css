@@ -1267,3 +1267,19 @@ body.cursor-ready .cursor-dot, body.cursor-ready .cursor-ring { opacity: 1; }
 @media (max-width: 640px) {
   .cta-band, .value-carousel-card { padding: 28px 22px; }
 }
+
+/* Wakeel product card art (drawn, no screenshots) */
+.product-card--wakeel { --gold: #5b4bdb; --amber: #8b7dff; }
+.product-card--wakeel .product-card-badge { background: rgba(91,75,219,0.12); border-color: rgba(91,75,219,0.3); color: var(--gold); }
+.wk-art {
+  position: relative; height: 190px; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 12px;
+  background: linear-gradient(145deg, #2a2273, #4f3bdb 70%, #7c6cff);
+}
+.wk-art::after { content: ""; position: absolute; inset: auto -40px -60px auto; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(circle, rgba(255,209,102,.35), transparent 70%); }
+.wk-art-logo { width: 64px; height: 64px; border-radius: 18px; box-shadow: 0 14px 30px -8px rgba(0,0,0,.5); z-index: 1; }
+.wk-art-post { z-index: 1; width: 64px; height: 80px; border-radius: 10px; background: #fff; padding: 8px; display: flex; flex-direction: column; gap: 5px; box-shadow: 0 10px 22px -8px rgba(0,0,0,.45); }
+.wk-art-post i { display: block; border-radius: 3px; background: #e6e3ff; height: 5px; }
+.wk-art-post i:first-child { height: 30px; background: linear-gradient(135deg, #7c6cff, #ffd166); border-radius: 6px; }
+.wk-art-post i:last-child { width: 60%; }
+.wk-art-post:nth-of-type(1) { transform: rotate(-7deg); }
+.wk-art-post:nth-of-type(3) { transform: rotate(7deg); }

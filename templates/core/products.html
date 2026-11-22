@@ -2,7 +2,7 @@
 {% load static i18n core_extras %}
 
 {% block title %}{% trans "Products" %} — {{ COMPANY_NAME }}{% endblock %}
-{% block meta_description %}{% blocktrans %}Our in-house SaaS products — Banan IMS for inventory & sales, and Banan BCMS for beauty and spa center management.{% endblocktrans %}{% endblock %}
+{% block meta_description %}{% blocktrans %}Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, and Wakeel, an AI marketing manager.{% endblocktrans %}{% endblock %}
 
 {% block content %}
 
@@ -10,7 +10,7 @@
   <div class="container">
     <div class="breadcrumb"><a href="{% url 'core:home' %}">{% trans "Home" %}</a> / {% trans "Products" %}</div>
     <h1>{% trans "Built in-house by Banan" %}</h1>
-    <p style="max-width:640px;">{% blocktrans %}Two live SaaS platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo.{% endblocktrans %}</p>
+    <p style="max-width:640px;">{% blocktrans %}Three live SaaS platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo.{% endblocktrans %}</p>
     <div class="products-intro-badges">
       <div>{% icon 'sparkle' size=16 %} {% trans "Built and run by our own team" %}</div>
       <div>{% icon 'globe' size=16 %} {% trans "Bilingual, Arabic-first interfaces" %}</div>
@@ -71,6 +71,8 @@
           </div>
         </div>
       </div>
+
+      {% include 'core/_wakeel_card.html' with tags=True %}
     </div>
   </div>
 </section>

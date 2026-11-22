@@ -46,6 +46,10 @@ class BananBCMSProductView(TemplateView):
     template_name = 'core/product_banan_bcms.html'
 
 
+class WakeelProductView(TemplateView):
+    template_name = 'core/product_wakeel.html'
+
+
 class ProductsIndexView(TemplateView):
     template_name = 'core/products.html'
 

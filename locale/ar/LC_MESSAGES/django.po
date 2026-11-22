@@ -914,10 +914,10 @@ msgstr "منتجاتنا الخاصة، نبنيها ونشغّلها بأنفس
 
 #: templates/core/home.html:122
 msgid ""
-"Two live SaaS platforms we design, build and operate ourselves — proof of "
+"Three live SaaS platforms we design, build and operate ourselves — proof of "
 "what we build for clients too."
 msgstr ""
-"منصتان حيّتان قمنا بتصميمهما وبنائهما وتشغيلهما بأنفسنا — دليل عملي على ما "
+"ثلاث منصات حيّة قمنا بتصميمها وبنائها وتشغيلها بأنفسنا — دليل عملي على ما "
 "نبنيه لعملائنا أيضاً."
 
 #: templates/core/home.html:132 templates/core/product_banan_ims.html:40
@@ -1925,18 +1925,17 @@ msgstr "جرّب النسخة الحية، أو تواصل معنا لبدء ا�
 
 #: templates/core/products.html:5
 msgid ""
-"Our in-house SaaS products — Banan IMS for inventory & sales, and Banan BCMS"
-" for beauty and spa center management."
+"Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, and Wakeel, an AI marketing manager."
 msgstr ""
 "منتجاتنا الخاصة القائمة على SaaS — بنان IMS لإدارة المخزون والمبيعات، وبنان "
 "BCMS لإدارة مراكز التجميل والسبا."
 
 #: templates/core/products.html:13
 msgid ""
-"Two live SaaS platforms we design, build and run ourselves — pick a product "
+"Three live SaaS platforms we design, build and run ourselves — pick a product "
 "to explore its screens, modules and a live demo."
 msgstr ""
-"منصتان حيّتان قمنا بتصميمهما وبنائهما وتشغيلهما بأنفسنا — اختر منتجاً "
+"ثلاث منصات حيّة قمنا بتصميمها وبنائها وتشغيلها بأنفسنا — اختر منتجاً "
 "لاستكشاف شاشاته ووحداته وتجربة نسخته الحية."
 
 #: templates/core/products.html:15
@@ -2179,3 +2178,247 @@ msgstr "إرسال موجز مشروعي"
 #: banan_config/settings.py
 msgid "Office 17, Floor 1, Building 57, Street 250, Zone 45, Doha, Qatar"
 msgstr "مكتب رقم 17، الطابق الأول، مبنى رقم 57، شارع رقم 250، منطقة رقم 45، الدوحة، قطر"
+
+#: templates/core/product_wakeel.html
+msgid "AI marketing manager"
+msgstr "مدير تسويق بالذكاء الاصطناعي"
+
+#: templates/core/product_wakeel.html
+msgid "Wakeel"
+msgstr "وكيل"
+
+#: templates/core/product_wakeel.html
+msgid "An AI marketing manager that learns your brand, plans the month, writes every post and designs it — ready for your approval."
+msgstr "مدير تسويق بالذكاء الاصطناعي يتعلّم علامتك، ويخطط للشهر، ويكتب كل منشور ويصمّمه — جاهزاً لاعتمادك."
+
+#: templates/core/product_wakeel.html
+msgid "Monthly content plan"
+msgstr "خطة محتوى شهرية"
+
+#: templates/core/product_wakeel.html
+msgid "Branded post designs"
+msgstr "تصاميم منشورات بهوية علامتك"
+
+#: templates/core/product_wakeel.html
+msgid "Facebook · Instagram · TikTok"
+msgstr "فيسبوك · إنستغرام · تيك توك"
+
+#: templates/core/product_wakeel.html
+msgid "Explore Wakeel"
+msgstr "استكشف وكيل"
+
+#: templates/core/product_wakeel.html
+msgid "Open Wakeel"
+msgstr "افتح وكيل"
+
+#: templates/core/product_wakeel.html
+msgid "Wakeel is an AI marketing manager that learns your brand, writes a monthly social media strategy and every post, designs the images in your brand colours and publishes to Facebook, Instagram and TikTok after your approval."
+msgstr "وكيل مدير تسويق بالذكاء الاصطناعي يتعلّم علامتك، ويكتب استراتيجية شهرية لمواقع التواصل وكل منشور، ويصمّم الصور بألوان علامتك، وينشر على فيسبوك وإنستغرام وتيك توك بعد اعتمادك."
+
+#: templates/core/product_wakeel.html
+msgid "A whole marketing team in one tool — meet <em>Wakeel</em>"
+msgstr "فريق تسويق كامل في أداة واحدة — تعرّف على <em>وكيل</em>"
+
+#: templates/core/product_wakeel.html
+msgid "Wakeel learns your brand, plans the month, writes every post and designs it in your colours and fonts. You review and approve — it publishes."
+msgstr "وكيل يتعلّم علامتك، ويخطط للشهر، ويكتب كل منشور ويصمّمه بألوانك وخطوطك. أنت تراجع وتعتمد — وهو ينشر."
+
+#: templates/core/product_wakeel.html
+msgid "This month's content plan"
+msgstr "خطة محتوى هذا الشهر"
+
+#: templates/core/product_wakeel.html
+msgid "New collection"
+msgstr "تشكيلة جديدة"
+
+#: templates/core/product_wakeel.html
+msgid "Weekly offer"
+msgstr "عرض الأسبوع"
+
+#: templates/core/product_wakeel.html
+msgid "Customer story"
+msgstr "قصة عميل"
+
+#: templates/core/product_wakeel.html
+msgid "Behind the scenes"
+msgstr "كواليس العمل"
+
+#: templates/core/product_wakeel.html
+msgid "Tip of the week"
+msgstr "نصيحة الأسبوع"
+
+#: templates/core/product_wakeel.html
+msgid "Ramadan offer"
+msgstr "عرض رمضان"
+
+#: templates/core/product_wakeel.html
+msgid "Mon"
+msgstr "الإثنين"
+
+#: templates/core/product_wakeel.html
+msgid "Wed"
+msgstr "الأربعاء"
+
+#: templates/core/product_wakeel.html
+msgid "Fri"
+msgstr "الجمعة"
+
+#: templates/core/product_wakeel.html
+msgid "Sat"
+msgstr "السبت"
+
+#: templates/core/product_wakeel.html
+msgid "12 posts"
+msgstr "12 منشوراً"
+
+#: templates/core/product_wakeel.html
+msgid "planned in minutes"
+msgstr "تُخطَّط في دقائق"
+
+#: templates/core/product_wakeel.html
+msgid "You approve"
+msgstr "أنت تعتمد"
+
+#: templates/core/product_wakeel.html
+msgid "nothing goes out without you"
+msgstr "لا يُنشر شيء بدون موافقتك"
+
+#: templates/core/product_wakeel.html
+msgid "From brand brief to published post"
+msgstr "من وصف العلامة إلى المنشور المنشور"
+
+#: templates/core/product_wakeel.html
+msgid "Wakeel replaces the agency back-and-forth with one simple monthly rhythm."
+msgstr "وكيل يغنيك عن مراسلات الوكالات بإيقاع شهري بسيط."
+
+#: templates/core/product_wakeel.html
+msgid "Teach it your brand"
+msgstr "علّمه علامتك"
+
+#: templates/core/product_wakeel.html
+msgid "Describe your business, audience and tone, and add your colours, fonts and logo once."
+msgstr "صِف نشاطك وجمهورك ونبرتك، وأضف ألوانك وخطوطك وشعارك مرة واحدة."
+
+#: templates/core/product_wakeel.html
+msgid "Get the monthly plan"
+msgstr "احصل على خطة الشهر"
+
+#: templates/core/product_wakeel.html
+msgid "Pick the month, platforms and posts per week — Wakeel writes the strategy and every post, with captions and hashtags."
+msgstr "اختر الشهر والمنصات وعدد المنشورات أسبوعياً — ويكتب وكيل الاستراتيجية وكل منشور مع النص والوسوم."
+
+#: templates/core/product_wakeel.html
+msgid "Designs in your style"
+msgstr "تصاميم بأسلوبك"
+
+#: templates/core/product_wakeel.html
+msgid "Every post image is designed in your brand colours, fonts and logo, in the right size for each platform."
+msgstr "تُصمَّم صورة كل منشور بألوان علامتك وخطوطها وشعارها، وبالمقاس المناسب لكل منصة."
+
+#: templates/core/product_wakeel.html
+msgid "Review and approve"
+msgstr "راجع واعتمد"
+
+#: templates/core/product_wakeel.html
+msgid "Edit in a live preview, comment, or share a private link so your client can approve without an account."
+msgstr "عدّل في معاينة مباشرة، أو علّق، أو شارك رابطاً خاصاً ليعتمد عميلك بدون حساب."
+
+#: templates/core/product_wakeel.html
+msgid "Publish"
+msgstr "انشر"
+
+#: templates/core/product_wakeel.html
+msgid "Publish to Facebook, Instagram and TikTok in one click, or schedule approved posts to go out on time."
+msgstr "انشر على فيسبوك وإنستغرام وتيك توك بضغطة واحدة، أو جدوِل المنشورات المعتمدة لتخرج في وقتها."
+
+#: templates/core/product_wakeel.html
+msgid "Learn and improve"
+msgstr "تعلّم وحسّن"
+
+#: templates/core/product_wakeel.html
+msgid "A monthly report shows what worked, and the next plan does more of it."
+msgstr "تقرير شهري يوضح ما نجح، والخطة التالية تكرّره أكثر."
+
+#: templates/core/product_wakeel.html
+msgid "Varied designs, never repetitive"
+msgstr "تصاميم متنوعة بلا تكرار"
+
+#: templates/core/product_wakeel.html
+msgid "Sixteen layouts, many colour schemes and decorations, so a month of posts never looks the same."
+msgstr "ستة عشر تخطيطاً وألوان وزخارف متعددة، فلا يتشابه شهر كامل من المنشورات."
+
+#: templates/core/product_wakeel.html
+msgid "Arabic first, dialects included"
+msgstr "عربي أولاً، مع اللهجات"
+
+#: templates/core/product_wakeel.html
+msgid "Write in Modern Standard Arabic, Gulf, Sudanese, Egyptian, Levantine Arabic or English, from the same post."
+msgstr "اكتب بالفصحى أو الخليجية أو السودانية أو المصرية أو الشامية أو الإنجليزية من المنشور نفسه."
+
+#: templates/core/product_wakeel.html
+msgid "Teams and several companies"
+msgstr "فرق وعدة شركات"
+
+#: templates/core/product_wakeel.html
+msgid "One account can run many companies, each with its own team, roles, brand kit and media library."
+msgstr "حساب واحد يدير عدة شركات، لكل منها فريقها وأدوارها وهويتها ومكتبة وسائطها."
+
+#: templates/core/product_wakeel.html
+msgid "Performance insights"
+msgstr "تحليلات الأداء"
+
+#: templates/core/product_wakeel.html
+msgid "Reach, likes and comments feed back into the next plan, with the best posting hours and a monthly report."
+msgstr "الوصول والإعجابات والتعليقات تغذّي الخطة التالية، مع أفضل أوقات النشر وتقرير شهري."
+
+#: templates/core/product_wakeel.html
+msgid "You stay in control"
+msgstr "أنت المتحكم"
+
+#: templates/core/product_wakeel.html
+msgid "Posts wait for review. Editors prepare, owners approve, and nothing is published without a green light."
+msgstr "المنشورات تنتظر المراجعة. المحررون يجهّزون، والمالكون يعتمدون، ولا يُنشر شيء بدون إشارة خضراء."
+
+#: templates/core/product_wakeel.html
+msgid "Works on any device"
+msgstr "يعمل على أي جهاز"
+
+#: templates/core/product_wakeel.html
+msgid "A bilingual web app that fits desktop and mobile, with drag-and-drop calendar rescheduling."
+msgstr "تطبيق ويب ثنائي اللغة يناسب الحاسوب والجوال، مع إعادة جدولة بالسحب والإفلات في التقويم."
+
+#: templates/core/product_wakeel.html
+msgid "Anyone who needs steady, good marketing"
+msgstr "لكل من يحتاج تسويقاً منتظماً وجيداً"
+
+#: templates/core/product_wakeel.html
+msgid "Small and medium businesses"
+msgstr "الأعمال الصغيرة والمتوسطة"
+
+#: templates/core/product_wakeel.html
+msgid "Restaurants and cafés"
+msgstr "المطاعم والمقاهي"
+
+#: templates/core/product_wakeel.html
+msgid "Salons and clinics"
+msgstr "الصالونات والعيادات"
+
+#: templates/core/product_wakeel.html
+msgid "Online stores"
+msgstr "المتاجر الإلكترونية"
+
+#: templates/core/product_wakeel.html
+msgid "Real estate"
+msgstr "العقارات"
+
+#: templates/core/product_wakeel.html
+msgid "Marketing agencies"
+msgstr "وكالات التسويق"
+
+#: templates/core/product_wakeel.html
+msgid "Ready to hand your marketing to Wakeel?"
+msgstr "جاهز لتسليم تسويقك إلى وكيل؟"
+
+#: templates/core/product_wakeel.html
+msgid "Open Wakeel, or talk to us about setting it up for your company."
+msgstr "افتح وكيل، أو كلّمنا لإعداده لشركتك."

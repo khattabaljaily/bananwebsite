@@ -1,0 +1,25 @@
+{% load i18n static core_extras %}
+<div class="product-card product-card--wakeel reveal">
+  <div class="product-card-media">
+    <div class="wk-art" aria-hidden="true">
+      <div class="wk-art-post"><i></i><i></i><i></i></div>
+      <img class="wk-art-logo" src="{% static 'images/products/wakeel/logo.svg' %}" alt="">
+      <div class="wk-art-post"><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="product-card-body">
+    <span class="product-card-badge">{% icon 'sparkle' size=14 %} {% trans "AI marketing manager" %}</span>
+    <h3>{% trans "Wakeel" %}</h3>
+    <p>{% trans "An AI marketing manager that learns your brand, plans the month, writes every post and designs it — ready for your approval." %}</p>
+    {% if tags %}
+    <ul class="product-card-tags">
+      <li>{% trans "Monthly content plan" %}</li>
+      <li>{% trans "Branded post designs" %}</li>
+      <li>{% trans "Facebook · Instagram · TikTok" %}</li>
+    </ul>
+    {% endif %}
+    <div class="product-card-actions">
+      <a href="{% url 'core:product_wakeel' %}" class="btn btn-primary{% if not tags %} magnetic{% endif %}">{% trans "Explore Wakeel" %} {% icon 'arrow' size=18 %}</a>
+    </div>
+  </div>
+</div>
