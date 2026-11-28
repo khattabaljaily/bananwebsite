@@ -1,0 +1,27 @@
+{% load i18n static core_extras %}
+<div class="product-card product-card--misfound reveal">
+  <div class="product-card-media browser-mock">
+    <div class="browser-chrome">
+      <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+      <div class="browser-url">misfound.com</div>
+    </div>
+    <div class="product-card-media-crop">
+      <img src="{% static 'images/products/misfound/home.png' %}" alt="{% trans 'Misfound home page' %}">
+    </div>
+  </div>
+  <div class="product-card-body">
+    <span class="product-card-badge">{% icon 'pin' size=14 %} {% trans "Lost and found platform" %}</span>
+    <h3>{% trans "Misfound" %}</h3>
+    <p>{% trans "A bilingual platform that connects people who lost something with people who found it, in hundreds of cities, with safe in-platform chat." %}</p>
+    {% if tags %}
+    <ul class="product-card-tags">
+      <li>{% trans "Smart matching" %}</li>
+      <li>{% trans "Secure chat" %}</li>
+      <li>{% trans "Arabic and English" %}</li>
+    </ul>
+    {% endif %}
+    <div class="product-card-actions">
+      <a href="{% url 'core:product_misfound' %}" class="btn btn-primary{% if not tags %} magnetic{% endif %}">{% trans "Explore Misfound" %} {% icon 'arrow' size=18 %}</a>
+    </div>
+  </div>
+</div>

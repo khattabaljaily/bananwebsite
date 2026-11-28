@@ -1,16 +1,16 @@
 {% extends "base.html" %}
 {% load static i18n core_extras %}
 
-{% block title %}{% trans "Products" %} — {{ COMPANY_NAME }}{% endblock %}
-{% block meta_description %}{% blocktrans %}Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, Banan Store for online selling, and Wakeel, an AI marketing manager.{% endblocktrans %}{% endblock %}
+{% block title %}{% trans "Platforms" %} — {{ COMPANY_NAME }}{% endblock %}
+{% block meta_description %}{% blocktrans %}Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, Banan Store for online selling, Misfound for lost and found, and Wakeel, an AI marketing manager.{% endblocktrans %}{% endblock %}
 
 {% block content %}
 
 <section class="page-header">
   <div class="container">
-    <div class="breadcrumb"><a href="{% url 'core:home' %}">{% trans "Home" %}</a> / {% trans "Products" %}</div>
+    <div class="breadcrumb"><a href="{% url 'core:home' %}">{% trans "Home" %}</a> / {% trans "Platforms" %}</div>
     <h1>{% trans "Built in-house by Banan" %}</h1>
-    <p style="max-width:640px;">{% blocktrans %}Five platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo.{% endblocktrans %}</p>
+    <p style="max-width:640px;">{% blocktrans %}Six platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo.{% endblocktrans %}</p>
     <div class="products-intro-badges">
       <div>{% icon 'sparkle' size=16 %} {% trans "Built and run by our own team" %}</div>
       <div>{% icon 'globe' size=16 %} {% trans "Bilingual, Arabic-first interfaces" %}</div>
@@ -75,6 +75,8 @@
       {% include 'core/_banan_platform_card.html' with tags=True %}
 
       {% include 'core/_banan_store_card.html' with tags=True %}
+
+      {% include 'core/_misfound_card.html' with tags=True %}
 
       {% include 'core/_wakeel_card.html' with tags=True %}
     </div>

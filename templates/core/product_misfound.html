@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% load static i18n core_extras %}
+
+{% block title %}{% trans "Misfound" %} — {% trans "Lost and found platform" %} — {{ COMPANY_NAME }}{% endblock %}
+{% block meta_description %}{% blocktrans %}Misfound is our in-house lost and found platform — post a lost or found report with a photo, get smart matches, chat safely inside the platform and verify ownership before handover, in Arabic and English.{% endblocktrans %}{% endblock %}
+
+{% block content %}
+
+<section class="product-hero">
+  <div class="container product-hero-grid">
+    <div>
+      <div class="product-badge-row">
+        <span class="product-badge">{% icon 'sparkle' size=14 %} {% trans "Built in-house by Banan" %}</span>
+        <span class="live-pill"><span class="live-dot"></span>{% trans "Live system · running right now" %}</span>
+      </div>
+      <h1>{% blocktrans %}Lost something? Found something? Meet <em>Misfound</em>{% endblocktrans %}</h1>
+      <p class="product-hero-lead">{% blocktrans %}A bilingual platform that brings lost and found reports together in one place. Post a report in minutes, get smart matches, and talk safely with the other person until the item is back with its owner.{% endblocktrans %}</p>
+      <div class="product-hero-actions">
+        <a href="https://misfound.com" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Open Misfound" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:contact' %}" class="btn btn-outline">{% trans "Talk to our team" %}</a>
+      </div>
+    </div>
+
+    <div class="hero-visual-wrap reveal">
+      <div class="browser-mock">
+        <div class="browser-chrome">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <div class="browser-url">misfound.com</div>
+        </div>
+        <img src="{% static 'images/products/misfound/home.png' %}" alt="{% trans 'Misfound home page' %}">
+      </div>
+      <div class="floating-chip floating-chip--top">
+        <div class="card-icon">{% icon 'globe' size=16 %}</div>
+        <div><strong>{% trans "EN / AR" %}</strong><span>{% trans "Arabic and English" %}</span></div>
+      </div>
+      <div class="floating-chip floating-chip--bottom">
+        <div class="card-icon">{% icon 'shield' size=16 %}</div>
+        <div><strong>{% trans "Secure chat" %}</strong><span>{% trans "your contact details stay private" %}</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <div class="eyebrow" style="justify-content:center;">{% trans "How it works" %}</div>
+      <h2>{% trans "From a report to getting it back" %}</h2>
+      <p>{% trans "Every step is designed to be quick and safe for both sides." %}</p>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'register' size=26 %}</div>
+        <h3>{% trans "Post a report" %}</h3>
+        <p>{% trans "Report an item you lost or found in minutes, with a photo, a description, the place and the date." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'sparkle' size=26 %}</div>
+        <h3>{% trans "Smart matching" %}</h3>
+        <p>{% trans "The platform compares your report with the opposite ones automatically and suggests what may match." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'support' size=26 %}</div>
+        <h3>{% trans "Chat safely" %}</h3>
+        <p>{% trans "Message the other person inside the platform. Your email and phone number are not shown directly to other users." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'lock' size=26 %}</div>
+        <h3>{% trans "Verify ownership" %}</h3>
+        <p>{% trans "A verification question you set helps make sure the item reaches its real owner before handover." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'check' size=26 %}</div>
+        <h3>{% trans "Rate the other side" %}</h3>
+        <p>{% trans "Once a report is resolved, each person can leave a star rating for the other." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'phone' size=26 %}</div>
+        <h3>{% trans "Stay informed" %}</h3>
+        <p>{% trans "Get notified about new messages and possible matches, and a reminder when a report has gone quiet." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <div class="eyebrow" style="justify-content:center;">{% trans "Built to be trusted" %}</div>
+      <h2>{% trans "Search, coverage and safety" %}</h2>
+      <p>{% trans "A public service that anyone can use, with the tools to keep it clean." %}</p>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'globe' size=26 %}</div>
+        <h3>{% trans "Hundreds of cities" %}</h3>
+        <p>{% trans "Browse reports by country, city and category, and search by the words you remember." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'devices' size=26 %}</div>
+        <h3>{% trans "Arabic and English" %}</h3>
+        <p>{% trans "The whole interface works in Arabic and English, on any phone or computer." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'shield' size=26 %}</div>
+        <h3>{% trans "Verified accounts" %}</h3>
+        <p>{% trans "Every account is confirmed with a code sent to its email." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'chart' size=26 %}</div>
+        <h3>{% trans "Report abuse" %}</h3>
+        <p>{% trans "Anyone can flag a misleading or inappropriate report, and our team reviews it." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>{% trans "Lost or found something today?" %}</h2>
+        <p>{% trans "Open Misfound and post a report, or talk to us about a platform like it for your community." %}</p>
+      </div>
+      <div class="actions">
+        <a href="https://misfound.com" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Open Misfound" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:contact' %}" class="btn btn-outline">{% trans "Contact us" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

@@ -2878,3 +2878,171 @@ msgstr "خمس منصات نصمّمها ونبنيها ونديرها بأنف�
 #: templates/core/product_banan_store.html
 msgid "View all products"
 msgstr "عرض كل المنتجات"
+
+#: templates/core/product_misfound.html
+msgid "Lost and found platform"
+msgstr "منصة المفقودات والموجودات"
+
+#: templates/core/product_misfound.html
+msgid "Misfound"
+msgstr "مِسفاوند"
+
+#: templates/core/product_misfound.html
+msgid "A bilingual platform that connects people who lost something with people who found it, in hundreds of cities, with safe in-platform chat."
+msgstr "منصة ثنائية اللغة تربط بين من فقد شيئاً ومن وجده في مئات المدن، مع محادثة آمنة داخل المنصة."
+
+#: templates/core/product_misfound.html
+msgid "Smart matching"
+msgstr "مطابقة ذكية"
+
+#: templates/core/product_misfound.html
+msgid "Secure chat"
+msgstr "محادثة آمنة"
+
+#: templates/core/product_misfound.html
+msgid "Explore Misfound"
+msgstr "استكشف مِسفاوند"
+
+#: templates/core/product_misfound.html
+msgid "Misfound home page"
+msgstr "الصفحة الرئيسية لمِسفاوند"
+
+#: templates/core/product_misfound.html
+msgid "Open Misfound"
+msgstr "افتح مِسفاوند"
+
+#: templates/core/product_misfound.html
+msgid "your contact details stay private"
+msgstr "بيانات تواصلك تبقى خاصة"
+
+#: templates/core/product_misfound.html
+msgid "From a report to getting it back"
+msgstr "من البلاغ إلى استرجاع الغرض"
+
+#: templates/core/product_misfound.html
+msgid "Every step is designed to be quick and safe for both sides."
+msgstr "كل خطوة مصمّمة لتكون سريعة وآمنة للطرفين."
+
+#: templates/core/product_misfound.html
+msgid "Post a report"
+msgstr "انشر بلاغاً"
+
+#: templates/core/product_misfound.html
+msgid "Report an item you lost or found in minutes, with a photo, a description, the place and the date."
+msgstr "بلّغ عن غرض فقدته أو عثرت عليه في دقائق، مع صورة ووصف ومكان وتاريخ."
+
+#: templates/core/product_misfound.html
+msgid "The platform compares your report with the opposite ones automatically and suggests what may match."
+msgstr "تقارن المنصة بلاغك تلقائياً بالبلاغات المقابلة وتقترح ما قد يطابقه."
+
+#: templates/core/product_misfound.html
+msgid "Chat safely"
+msgstr "تحدّث بأمان"
+
+#: templates/core/product_misfound.html
+msgid "Message the other person inside the platform. Your email and phone number are not shown directly to other users."
+msgstr "راسل الطرف الآخر داخل المنصة. لا يظهر بريدك الإلكتروني ولا رقم هاتفك مباشرة للمستخدمين الآخرين."
+
+#: templates/core/product_misfound.html
+msgid "Verify ownership"
+msgstr "تحقّق من الملكية"
+
+#: templates/core/product_misfound.html
+msgid "A verification question you set helps make sure the item reaches its real owner before handover."
+msgstr "سؤال تحقق تضعه أنت يساعد على التأكد من وصول الغرض إلى صاحبه الحقيقي قبل التسليم."
+
+#: templates/core/product_misfound.html
+msgid "Rate the other side"
+msgstr "قيّم الطرف الآخر"
+
+#: templates/core/product_misfound.html
+msgid "Once a report is resolved, each person can leave a star rating for the other."
+msgstr "بعد حل البلاغ، يستطيع كل طرف أن يترك تقييماً بالنجوم للطرف الآخر."
+
+#: templates/core/product_misfound.html
+msgid "Stay informed"
+msgstr "ابقَ على اطلاع"
+
+#: templates/core/product_misfound.html
+msgid "Get notified about new messages and possible matches, and a reminder when a report has gone quiet."
+msgstr "تصلك إشعارات بالرسائل الجديدة والمطابقات المحتملة، وتذكير عندما يهدأ بلاغ لفترة."
+
+#: templates/core/product_misfound.html
+msgid "Built to be trusted"
+msgstr "مبنية لتكون موثوقة"
+
+#: templates/core/product_misfound.html
+msgid "Search, coverage and safety"
+msgstr "البحث والتغطية والأمان"
+
+#: templates/core/product_misfound.html
+msgid "A public service that anyone can use, with the tools to keep it clean."
+msgstr "خدمة عامة يستخدمها الجميع، بأدوات تحافظ على نظافتها."
+
+#: templates/core/product_misfound.html
+msgid "Hundreds of cities"
+msgstr "مئات المدن"
+
+#: templates/core/product_misfound.html
+msgid "Browse reports by country, city and category, and search by the words you remember."
+msgstr "تصفّح البلاغات حسب الدولة والمدينة والتصنيف، وابحث بالكلمات التي تتذكرها."
+
+#: templates/core/product_misfound.html
+msgid "The whole interface works in Arabic and English, on any phone or computer."
+msgstr "الواجهة كلها تعمل بالعربية والإنجليزية، على أي هاتف أو حاسوب."
+
+#: templates/core/product_misfound.html
+msgid "Every account is confirmed with a code sent to its email."
+msgstr "كل حساب يُؤكَّد برمز يصل إلى بريده الإلكتروني."
+
+#: templates/core/product_misfound.html
+msgid "Report abuse"
+msgstr "الإبلاغ عن إساءة"
+
+#: templates/core/product_misfound.html
+msgid "Anyone can flag a misleading or inappropriate report, and our team reviews it."
+msgstr "يستطيع أي شخص الإبلاغ عن بلاغ مضلِّل أو غير لائق، ويراجعه فريقنا."
+
+#: templates/core/product_misfound.html
+msgid "Lost or found something today?"
+msgstr "فقدت شيئاً أو وجدته اليوم؟"
+
+#: templates/core/product_misfound.html
+msgid "Open Misfound and post a report, or talk to us about a platform like it for your community."
+msgstr "افتح مِسفاوند وانشر بلاغاً، أو حدّثنا عن منصة مثلها لمجتمعك."
+
+#: templates/core/product_misfound.html
+msgid "Misfound is our in-house lost and found platform — post a lost or found report with a photo, get smart matches, chat safely inside the platform and verify ownership before handover, in Arabic and English."
+msgstr "مِسفاوند منصتنا الخاصة للمفقودات والموجودات — انشر بلاغ فقدان أو عثور بصورة، واحصل على مطابقات ذكية، وتحدّث بأمان داخل المنصة وتحقّق من الملكية قبل التسليم، بالعربية والإنجليزية."
+
+#: templates/core/product_misfound.html
+msgid "Lost something? Found something? Meet <em>Misfound</em>"
+msgstr "فقدت شيئاً؟ وجدت شيئاً؟ تعرّف على <em>مِسفاوند</em>"
+
+#: templates/core/product_misfound.html
+msgid "A bilingual platform that brings lost and found reports together in one place. Post a report in minutes, get smart matches, and talk safely with the other person until the item is back with its owner."
+msgstr "منصة ثنائية اللغة تجمع بلاغات المفقودات والموجودات في مكان واحد. انشر بلاغك في دقائق، واحصل على مطابقات ذكية، وتحدّث بأمان مع الطرف الآخر حتى يعود الغرض إلى صاحبه."
+
+#: templates/core/product_misfound.html
+msgid "Platforms"
+msgstr "المنصات"
+
+#: templates/core/product_misfound.html
+msgid "Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, Banan Store for online selling, Misfound for lost and found, and Wakeel, an AI marketing manager."
+msgstr "منتجاتنا الخاصة بنظام SaaS: بنان IMS للمخزون والمبيعات، وبنان BCMS لإدارة مراكز التجميل والسبا، ومنصة بنان لأدوات الذكاء الاصطناعي، وبنان ستور للبيع الإلكتروني، ومِسفاوند للمفقودات والموجودات، ووكيل مدير التسويق بالذكاء الاصطناعي."
+
+#: templates/core/product_misfound.html
+msgid "Six platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo."
+msgstr "ست منصات نصمّمها ونبنيها ونديرها بأنفسنا — اختر منصة لتستكشف شاشاتها ووحداتها ونسختها التجريبية."
+
+#: templates/core/product_misfound.html
+msgid "Six platforms we design, build and operate ourselves — proof of what we build for clients too."
+msgstr "ست منصات نصمّمها ونبنيها ونديرها بأنفسنا، وهي دليل على ما نبنيه لعملائنا أيضاً."
+
+#: templates/core/product_misfound.html
+msgid "View all platforms"
+msgstr "عرض كل المنصات"
+
+#: templates/core/product_misfound.html
+msgid "All platforms"
+msgstr "كل المنصات"

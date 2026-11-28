@@ -15,9 +15,12 @@ urlpatterns = [
     path('portfolio/wakeel/', views.WakeelProductView.as_view(), name='product_wakeel'),
     path('portfolio/banan-platform/', views.BananPlatformProductView.as_view(), name='product_banan_platform'),
     path('portfolio/banan-store/', views.BananStoreProductView.as_view(), name='product_banan_store'),
-    path('products/', views.ProductsIndexView.as_view(), name='products'),
-    # "Our work" was merged into Products: the old list address now leads there
-    path('portfolio/', RedirectView.as_view(pattern_name='core:products', permanent=True), name='portfolio'),
+    path('portfolio/misfound/', views.MisfoundProductView.as_view(), name='product_misfound'),
+    path('platforms/', views.PlatformsIndexView.as_view(), name='platforms'),
+    # the section used to be called Products: the old address leads to the new one
+    path('products/', RedirectView.as_view(pattern_name='core:platforms', permanent=True)),
+    # "Our work" was merged into Platforms: the old list address now leads there
+    path('portfolio/', RedirectView.as_view(pattern_name='core:platforms', permanent=True), name='portfolio'),
     path('portfolio/<slug:slug>/', views.PortfolioDetailView.as_view(), name='project_detail'),
     path('contact/', views.ContactView.as_view(), name='contact'),
     path('website-design-request/', views.WebsiteRequestView.as_view(), name='website_request'),

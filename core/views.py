@@ -24,7 +24,7 @@ def set_language_redirect(request, lang_code):
 
 
 # Projects that are shown as in-house products (own card and page), so they are left out of the projects list.
-PRODUCT_SLUGS = ('banan-ims', 'banan-store')
+PRODUCT_SLUGS = ('banan-ims', 'banan-store', 'misfound')
 
 
 class HomeView(TemplateView):
@@ -62,12 +62,16 @@ class BananStoreProductView(TemplateView):
     template_name = 'core/product_banan_store.html'
 
 
-class ProductsIndexView(TemplateView):
-    template_name = 'core/products.html'
+class MisfoundProductView(TemplateView):
+    template_name = 'core/product_misfound.html'
+
+
+class PlatformsIndexView(TemplateView):
+    template_name = 'core/platforms.html'
 
     def get_context_data(self, **kwargs):
         ctx = super().get_context_data(**kwargs)
-        # The former "Our work" projects now live here, under the in-house products.
+        # The former "Our work" projects now live here, under the in-house platforms.
         ctx['projects'] = Project.objects.exclude(slug__in=PRODUCT_SLUGS)
         return ctx
 

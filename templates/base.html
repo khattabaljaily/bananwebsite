@@ -32,7 +32,7 @@
         <a href="{% url 'core:about' %}" class="{% if request.resolver_match.url_name == 'about' %}is-active{% endif %}">{% trans "About" %}</a>
         <a href="{% url 'core:services' %}" class="{% if 'service' in request.resolver_match.url_name %}is-active{% endif %}">{% trans "Services" %}</a>
         {% if SHOW_PRODUCTS_NAV %}
-        <a href="{% url 'core:products' %}" class="{% if 'product' in request.resolver_match.url_name or 'project' in request.resolver_match.url_name %}is-active{% endif %}">{% trans "Products" %}</a>
+        <a href="{% url 'core:platforms' %}" class="{% if 'platform' in request.resolver_match.url_name or 'product' in request.resolver_match.url_name or 'project' in request.resolver_match.url_name %}is-active{% endif %}">{% trans "Platforms" %}</a>
         {% endif %}
         <a href="{% url 'core:contact' %}" class="{% if request.resolver_match.url_name == 'contact' %}is-active{% endif %}">{% trans "Contact" %}</a>
       </nav>
@@ -79,7 +79,7 @@
           <ul>
             <li><a href="{% url 'core:about' %}">{% trans "About us" %}</a></li>
             <li><a href="{% url 'core:services' %}">{% trans "Services" %}</a></li>
-            {% if SHOW_PRODUCTS_NAV %}<li><a href="{% url 'core:products' %}">{% trans "Products" %}</a></li>{% endif %}
+            {% if SHOW_PRODUCTS_NAV %}<li><a href="{% url 'core:platforms' %}">{% trans "Platforms" %}</a></li>{% endif %}
             <li><a href="{% url 'core:contact' %}">{% trans "Contact" %}</a></li>
           </ul>
         </div>
