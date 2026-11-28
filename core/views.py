@@ -50,6 +50,10 @@ class WakeelProductView(TemplateView):
     template_name = 'core/product_wakeel.html'
 
 
+class BananPlatformProductView(TemplateView):
+    template_name = 'core/product_banan_platform.html'
+
+
 class ProductsIndexView(TemplateView):
     template_name = 'core/products.html'
 

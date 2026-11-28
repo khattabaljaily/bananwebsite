@@ -2422,3 +2422,251 @@ msgstr "جاهز لتسليم تسويقك إلى وكيل؟"
 #: templates/core/product_wakeel.html
 msgid "Open Wakeel, or talk to us about setting it up for your company."
 msgstr "افتح وكيل، أو كلّمنا لإعداده لشركتك."
+
+#: templates/core/product_banan_platform.html
+msgid "Banan Platform"
+msgstr "منصة بنان"
+
+#: templates/core/product_banan_platform.html
+msgid "AI tools for documents and careers"
+msgstr "أدوات ذكاء اصطناعي للمستندات والوظائف"
+
+#: templates/core/product_banan_platform.html
+msgid "Open Banan Platform"
+msgstr "افتح منصة بنان"
+
+#: templates/core/product_banan_platform.html
+msgid "Banan Platform dashboard"
+msgstr "لوحة منصة بنان"
+
+#: templates/core/product_banan_platform.html
+msgid "10 QAR"
+msgstr "10 ريال"
+
+#: templates/core/product_banan_platform.html
+msgid "welcome gift"
+msgstr "هدية ترحيب"
+
+#: templates/core/product_banan_platform.html
+msgid "Auto refund"
+msgstr "استرداد تلقائي"
+
+#: templates/core/product_banan_platform.html
+msgid "if a service fails"
+msgstr "إذا فشلت الخدمة"
+
+#: templates/core/product_banan_platform.html
+msgid "AI tools in one place"
+msgstr "أدوات ذكاء اصطناعي في مكان واحد"
+
+#: templates/core/product_banan_platform.html
+msgid "QAR"
+msgstr "ريال"
+
+#: templates/core/product_banan_platform.html
+msgid "Clear prices in Qatari riyals"
+msgstr "أسعار واضحة بالريال القطري"
+
+#: templates/core/product_banan_platform.html
+msgid "Arabic and English interface"
+msgstr "واجهة بالعربية والإنجليزية"
+
+#: templates/core/product_banan_platform.html
+msgid "Days, then your files are deleted"
+msgstr "أيام ثم تُحذف ملفاتك"
+
+#: templates/core/product_banan_platform.html
+msgid "The tools"
+msgstr "الأدوات"
+
+#: templates/core/product_banan_platform.html
+msgid "Everything you need, one account"
+msgstr "كل ما تحتاجه في حساب واحد"
+
+#: templates/core/product_banan_platform.html
+msgid "Each tool is focused, fast and designed for real day-to-day work."
+msgstr "كل أداة مركّزة وسريعة ومصممة للعمل اليومي الفعلي."
+
+#: templates/core/product_banan_platform.html
+msgid "CV Builder and Analyzer"
+msgstr "منشئ السيرة الذاتية ومحللها"
+
+#: templates/core/product_banan_platform.html
+msgid "Build a professional resume with AI help, score it for applicant tracking systems and get improvement tips."
+msgstr "ابنِ سيرة ذاتية احترافية بمساعدة الذكاء الاصطناعي، وقيّمها لأنظمة تتبع المتقدمين، واحصل على نصائح للتحسين."
+
+#: templates/core/product_banan_platform.html
+msgid "Contract Generator"
+msgstr "منشئ العقود"
+
+#: templates/core/product_banan_platform.html
+msgid "Rental, freelance, partnership and NDA contracts written with AI, ready to export as PDF."
+msgstr "عقود الإيجار والعمل الحر والشراكة وعدم الإفصاح مكتوبة بالذكاء الاصطناعي وجاهزة للتصدير بصيغة PDF."
+
+#: templates/core/product_banan_platform.html
+msgid "Document Translator"
+msgstr "مترجم المستندات"
+
+#: templates/core/product_banan_platform.html
+msgid "Translate Word and PDF documents while keeping the layout, and download the result."
+msgstr "ترجم مستندات Word وPDF مع الحفاظ على التنسيق، ونزّل النتيجة."
+
+#: templates/core/product_banan_platform.html
+msgid "Document Summarizer"
+msgstr "ملخّص المستندات"
+
+#: templates/core/product_banan_platform.html
+msgid "Turn long documents into short, clear summaries in the language you choose."
+msgstr "حوّل المستندات الطويلة إلى ملخصات قصيرة وواضحة باللغة التي تختارها."
+
+#: templates/core/product_banan_platform.html
+msgid "Device and Car Comparators"
+msgstr "مقارنة الأجهزة والسيارات"
+
+#: templates/core/product_banan_platform.html
+msgid "Compare any two phones or cars and get a detailed analysis with a clear winner."
+msgstr "قارن بين أي هاتفين أو سيارتين واحصل على تحليل مفصل وفائز واضح."
+
+#: templates/core/product_banan_platform.html
+msgid "OCR and PDF to Word"
+msgstr "قراءة المسح الضوئي وتحويل PDF إلى Word"
+
+#: templates/core/product_banan_platform.html
+msgid "Read scans and photos into editable text, and turn PDF files into Word documents."
+msgstr "حوّل المسح الضوئي والصور إلى نص قابل للتحرير، وملفات PDF إلى مستندات Word."
+
+#: templates/core/product_banan_platform.html
+msgid "Simple pricing"
+msgstr "تسعير بسيط"
+
+#: templates/core/product_banan_platform.html
+msgid "Pay only for what you use"
+msgstr "ادفع فقط مقابل ما تستخدمه"
+
+#: templates/core/product_banan_platform.html
+msgid "No subscription. Top up your balance in Qatari riyals and spend it on any tool."
+msgstr "بلا اشتراك. اشحن رصيدك بالريال القطري وأنفقه على أي أداة."
+
+#: templates/core/product_banan_platform.html
+msgid "A fixed price for every service"
+msgstr "سعر ثابت لكل خدمة"
+
+#: templates/core/product_banan_platform.html
+msgid "You see the price before you run a service, and exactly that amount is charged — nothing more."
+msgstr "ترى السعر قبل تشغيل الخدمة، ويُخصم هذا المبلغ بالضبط دون أي زيادة."
+
+#: templates/core/product_banan_platform.html
+msgid "Failed? You are refunded"
+msgstr "فشلت الخدمة؟ يُردّ إليك المبلغ"
+
+#: templates/core/product_banan_platform.html
+msgid "A service is charged only when the work succeeds. A failed request is refunded automatically."
+msgstr "لا تُخصم الخدمة إلا عند نجاح العمل، وأي طلب يفشل يُردّ مبلغه تلقائياً."
+
+#: templates/core/product_banan_platform.html
+msgid "A welcome gift"
+msgstr "هدية ترحيب"
+
+#: templates/core/product_banan_platform.html
+msgid "Verify your email and get 10 Qatari riyals to try the tools."
+msgstr "أكّد بريدك الإلكتروني واحصل على 10 ريالات قطرية لتجربة الأدوات."
+
+#: templates/core/product_banan_platform.html
+msgid "Your files stay yours"
+msgstr "ملفاتك تبقى ملكك"
+
+#: templates/core/product_banan_platform.html
+msgid "Uploaded files are deleted automatically after seven days, and stamps and signatures are never copied."
+msgstr "تُحذف الملفات المرفوعة تلقائياً بعد سبعة أيام، ولا تُنسخ الأختام والتواقيع أبداً."
+
+#: templates/core/product_banan_platform.html
+msgid "Verified accounts"
+msgstr "حسابات موثّقة"
+
+#: templates/core/product_banan_platform.html
+msgid "Every account is confirmed with a code sent to its email, and the service is for residents of Qatar."
+msgstr "يُؤكَّد كل حساب برمز يصل إلى بريده الإلكتروني، والخدمة لمقيمي دولة قطر."
+
+#: templates/core/product_banan_platform.html
+msgid "A bilingual web app with light and dark themes that fits desktop and mobile, and installs like an app."
+msgstr "تطبيق ويب ثنائي اللغة بمظهرين فاتح وداكن، يناسب الحاسوب والجوال، ويُثبَّت كتطبيق."
+
+#: templates/core/product_banan_platform.html
+msgid "A real interface, not a mockup"
+msgstr "واجهة حقيقية وليست تصميماً تخيلياً"
+
+#: templates/core/product_banan_platform.html
+msgid "Choose your tool"
+msgstr "اختر أداتك"
+
+#: templates/core/product_banan_platform.html
+msgid "Document translator"
+msgstr "مترجم المستندات"
+
+#: templates/core/product_banan_platform.html
+msgid "Pricing page"
+msgstr "صفحة الأسعار"
+
+#: templates/core/product_banan_platform.html
+msgid "Clear prices"
+msgstr "أسعار واضحة"
+
+#: templates/core/product_banan_platform.html
+msgid "Your profile"
+msgstr "ملفك الشخصي"
+
+#: templates/core/product_banan_platform.html
+msgid "Your profile, top-ups and service history"
+msgstr "ملفك الشخصي وسجل الشحن وسجل الخدمات"
+
+#: templates/core/product_banan_platform.html
+msgid "Ready to try Banan Platform?"
+msgstr "هل أنت مستعد لتجربة منصة بنان؟"
+
+#: templates/core/product_banan_platform.html
+msgid "Open the platform, or talk to us about a custom tool for your business."
+msgstr "افتح المنصة، أو حدّثنا عن أداة مخصصة لعملك."
+
+#: templates/core/product_banan_platform.html
+msgid "Banan Platform is our in-house platform of AI tools — CV builder, contracts, translation, summaries, comparisons, OCR and PDF to Word — with clear prices in Qatari riyals and no subscription."
+msgstr "منصة بنان هي منصتنا الخاصة لأدوات الذكاء الاصطناعي: منشئ السيرة الذاتية والعقود والترجمة والتلخيص والمقارنات وقراءة المسح الضوئي وتحويل PDF إلى Word، بأسعار واضحة بالريال القطري وبلا اشتراك."
+
+#: templates/core/product_banan_platform.html
+msgid "One platform, many smart tools — meet <em>Banan Platform</em>"
+msgstr "منصة واحدة وأدوات ذكية كثيرة — تعرّف على <em>منصة بنان</em>"
+
+#: templates/core/product_banan_platform.html
+msgid "A CV builder, contract generator, document translator, summarizer, comparators, OCR and PDF to Word — all in one place. Every service has a fixed price in Qatari riyals, and you pay only for what you use."
+msgstr "منشئ سيرة ذاتية ومولّد عقود ومترجم مستندات وملخّص ومقارنات وقراءة مسح ضوئي وتحويل PDF إلى Word، كلها في مكان واحد. لكل خدمة سعر ثابت بالريال القطري، وتدفع فقط مقابل ما تستخدمه."
+
+#: templates/core/product_banan_platform.html
+msgid "CV builder, contracts, translation, summaries, comparisons, OCR and PDF to Word — one account, clear prices in Qatari riyals."
+msgstr "سيرة ذاتية وعقود وترجمة وتلخيص ومقارنات وقراءة مسح ضوئي وتحويل PDF إلى Word — حساب واحد وأسعار واضحة بالريال القطري."
+
+#: templates/core/product_banan_platform.html
+msgid "9 AI tools"
+msgstr "9 أدوات ذكاء اصطناعي"
+
+#: templates/core/product_banan_platform.html
+msgid "Pay per use in QAR"
+msgstr "الدفع حسب الاستخدام بالريال"
+
+#: templates/core/product_banan_platform.html
+msgid "Arabic and English"
+msgstr "عربي وإنجليزي"
+
+#: templates/core/product_banan_platform.html
+msgid "Explore Banan Platform"
+msgstr "استكشف منصة بنان"
+
+#: templates/core/product_banan_platform.html
+msgid "Four live platforms we design, build and operate ourselves — proof of what we build for clients too."
+msgstr "أربع منصات حيّة نصمّمها ونبنيها ونديرها بأنفسنا، وهي دليل على ما نبنيه لعملائنا أيضاً."
+
+#: templates/core/product_banan_platform.html
+msgid "Four live platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo."
+msgstr "أربع منصات حيّة نصمّمها ونبنيها ونديرها بأنفسنا — اختر منتجاً لتستكشف شاشاته ووحداته ونسخته التجريبية الحية."
+
+#: templates/core/product_banan_platform.html
+msgid "Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, and Wakeel, an AI marketing manager."
+msgstr "منتجاتنا الخاصة بنظام SaaS: بنان IMS للمخزون والمبيعات، وبنان BCMS لإدارة مراكز التجميل والسبا، ومنصة بنان لأدوات الذكاء الاصطناعي، ووكيل مدير التسويق بالذكاء الاصطناعي."

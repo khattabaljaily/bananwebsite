@@ -1,0 +1,27 @@
+{% load i18n static core_extras %}
+<div class="product-card product-card--platform reveal">
+  <div class="product-card-media browser-mock">
+    <div class="browser-chrome">
+      <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+      <div class="browser-url">bananplatform.com</div>
+    </div>
+    <div class="product-card-media-crop">
+      <img src="{% static 'images/products/banan-platform/dashboard.png' %}" alt="{% trans 'Banan Platform dashboard' %}">
+    </div>
+  </div>
+  <div class="product-card-body">
+    <span class="product-card-badge">{% icon 'sparkle' size=14 %} {% trans "AI tools for documents and careers" %}</span>
+    <h3>{% trans "Banan Platform" %}</h3>
+    <p>{% trans "CV builder, contracts, translation, summaries, comparisons, OCR and PDF to Word — one account, clear prices in Qatari riyals." %}</p>
+    {% if tags %}
+    <ul class="product-card-tags">
+      <li>{% trans "9 AI tools" %}</li>
+      <li>{% trans "Pay per use in QAR" %}</li>
+      <li>{% trans "Arabic and English" %}</li>
+    </ul>
+    {% endif %}
+    <div class="product-card-actions">
+      <a href="{% url 'core:product_banan_platform' %}" class="btn btn-primary{% if not tags %} magnetic{% endif %}">{% trans "Explore Banan Platform" %} {% icon 'arrow' size=18 %}</a>
+    </div>
+  </div>
+</div>

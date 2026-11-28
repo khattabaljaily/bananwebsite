@@ -1,0 +1,184 @@
+{% extends "base.html" %}
+{% load static i18n core_extras %}
+
+{% block title %}{% trans "Banan Platform" %} — {% trans "AI tools for documents and careers" %} — {{ COMPANY_NAME }}{% endblock %}
+{% block meta_description %}{% blocktrans %}Banan Platform is our in-house platform of AI tools — CV builder, contracts, translation, summaries, comparisons, OCR and PDF to Word — with clear prices in Qatari riyals and no subscription.{% endblocktrans %}{% endblock %}
+
+{% block content %}
+
+<section class="product-hero">
+  <div class="container product-hero-grid">
+    <div>
+      <div class="product-badge-row">
+        <span class="product-badge">{% icon 'sparkle' size=14 %} {% trans "Built in-house by Banan" %}</span>
+        <span class="live-pill"><span class="live-dot"></span>{% trans "Live system · running right now" %}</span>
+      </div>
+      <h1>{% blocktrans %}One platform, many smart tools — meet <em>Banan Platform</em>{% endblocktrans %}</h1>
+      <p class="product-hero-lead">{% blocktrans %}A CV builder, contract generator, document translator, summarizer, comparators, OCR and PDF to Word — all in one place. Every service has a fixed price in Qatari riyals, and you pay only for what you use.{% endblocktrans %}</p>
+      <div class="product-hero-actions">
+        <a href="https://bananplatform.com" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Open Banan Platform" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:contact' %}" class="btn btn-outline">{% trans "Talk to our team" %}</a>
+      </div>
+    </div>
+
+    <div class="hero-visual-wrap reveal">
+      <div class="browser-mock">
+        <div class="browser-chrome">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <div class="browser-url">bananplatform.com</div>
+        </div>
+        <img src="{% static 'images/products/banan-platform/dashboard.png' %}" alt="{% trans 'Banan Platform dashboard' %}">
+      </div>
+      <div class="floating-chip floating-chip--top">
+        <div class="card-icon">{% icon 'wallet' size=16 %}</div>
+        <div><strong>{% trans "10 QAR" %}</strong><span>{% trans "welcome gift" %}</span></div>
+      </div>
+      <div class="floating-chip floating-chip--bottom">
+        <div class="card-icon">{% icon 'check' size=16 %}</div>
+        <div><strong>{% trans "Auto refund" %}</strong><span>{% trans "if a service fails" %}</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stat-strip">
+  <div class="container">
+    <div class="stat"><strong data-count="9">0</strong><span>{% trans "AI tools in one place" %}</span></div>
+    <div class="stat"><strong>{% trans "QAR" %}</strong><span>{% trans "Clear prices in Qatari riyals" %}</span></div>
+    <div class="stat"><strong>{% trans "EN / AR" %}</strong><span>{% trans "Arabic and English interface" %}</span></div>
+    <div class="stat"><strong data-count="7">0</strong><span>{% trans "Days, then your files are deleted" %}</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <div class="eyebrow" style="justify-content:center;">{% trans "The tools" %}</div>
+      <h2>{% trans "Everything you need, one account" %}</h2>
+      <p>{% trans "Each tool is focused, fast and designed for real day-to-day work." %}</p>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'users' size=26 %}</div>
+        <h3>{% trans "CV Builder and Analyzer" %}</h3>
+        <p>{% trans "Build a professional resume with AI help, score it for applicant tracking systems and get improvement tips." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'register' size=26 %}</div>
+        <h3>{% trans "Contract Generator" %}</h3>
+        <p>{% trans "Rental, freelance, partnership and NDA contracts written with AI, ready to export as PDF." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'globe' size=26 %}</div>
+        <h3>{% trans "Document Translator" %}</h3>
+        <p>{% trans "Translate Word and PDF documents while keeping the layout, and download the result." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'sparkle' size=26 %}</div>
+        <h3>{% trans "Document Summarizer" %}</h3>
+        <p>{% trans "Turn long documents into short, clear summaries in the language you choose." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'chart' size=26 %}</div>
+        <h3>{% trans "Device and Car Comparators" %}</h3>
+        <p>{% trans "Compare any two phones or cars and get a detailed analysis with a clear winner." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'box' size=26 %}</div>
+        <h3>{% trans "OCR and PDF to Word" %}</h3>
+        <p>{% trans "Read scans and photos into editable text, and turn PDF files into Word documents." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <div class="eyebrow" style="justify-content:center;">{% trans "Simple pricing" %}</div>
+      <h2>{% trans "Pay only for what you use" %}</h2>
+      <p>{% trans "No subscription. Top up your balance in Qatari riyals and spend it on any tool." %}</p>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'wallet' size=26 %}</div>
+        <h3>{% trans "A fixed price for every service" %}</h3>
+        <p>{% trans "You see the price before you run a service, and exactly that amount is charged — nothing more." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'check' size=26 %}</div>
+        <h3>{% trans "Failed? You are refunded" %}</h3>
+        <p>{% trans "A service is charged only when the work succeeds. A failed request is refunded automatically." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'sparkle' size=26 %}</div>
+        <h3>{% trans "A welcome gift" %}</h3>
+        <p>{% trans "Verify your email and get 10 Qatari riyals to try the tools." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'lock' size=26 %}</div>
+        <h3>{% trans "Your files stay yours" %}</h3>
+        <p>{% trans "Uploaded files are deleted automatically after seven days, and stamps and signatures are never copied." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'shield' size=26 %}</div>
+        <h3>{% trans "Verified accounts" %}</h3>
+        <p>{% trans "Every account is confirmed with a code sent to its email, and the service is for residents of Qatar." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'devices' size=26 %}</div>
+        <h3>{% trans "Works on any device" %}</h3>
+        <p>{% trans "A bilingual web app with light and dark themes that fits desktop and mobile, and installs like an app." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <div class="eyebrow" style="justify-content:center;">{% trans "See it in action" %}</div>
+      <h2>{% trans "A real interface, not a mockup" %}</h2>
+    </div>
+    <div class="gallery-grid">
+      <button class="gallery-item reveal" type="button" data-lightbox="{% static 'images/products/banan-platform/dashboard.png' %}">
+        <img src="{% static 'images/products/banan-platform/dashboard.png' %}" alt="{% trans 'Banan Platform dashboard' %}">
+        <span class="gallery-cap">{% trans "Choose your tool" %}</span>
+      </button>
+      <button class="gallery-item reveal" type="button" data-lightbox="{% static 'images/products/banan-platform/translate.png' %}">
+        <img src="{% static 'images/products/banan-platform/translate.png' %}" alt="{% trans 'Document translator' %}">
+        <span class="gallery-cap">{% trans "Document translator" %}</span>
+      </button>
+      <button class="gallery-item reveal" type="button" data-lightbox="{% static 'images/products/banan-platform/pricing.png' %}">
+        <img src="{% static 'images/products/banan-platform/pricing.png' %}" alt="{% trans 'Pricing page' %}">
+        <span class="gallery-cap">{% trans "Clear prices" %}</span>
+      </button>
+      <button class="gallery-item reveal" type="button" data-lightbox="{% static 'images/products/banan-platform/profile.png' %}">
+        <img src="{% static 'images/products/banan-platform/profile.png' %}" alt="{% trans 'Your profile' %}">
+        <span class="gallery-cap">{% trans "Your profile, top-ups and service history" %}</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>{% trans "Ready to try Banan Platform?" %}</h2>
+        <p>{% trans "Open the platform, or talk to us about a custom tool for your business." %}</p>
+      </div>
+      <div class="actions">
+        <a href="https://bananplatform.com" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Open Banan Platform" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:contact' %}" class="btn btn-outline">{% trans "Contact us" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox">
+  <button class="lightbox-close" type="button" aria-label="{% trans 'Close' %}">{% icon 'close' size=18 %}</button>
+  <img src="" alt="">
+</div>
+
+{% endblock %}
