@@ -2,7 +2,7 @@
 {% load static i18n core_extras %}
 
 {% block title %}{% trans "Products" %} — {{ COMPANY_NAME }}{% endblock %}
-{% block meta_description %}{% blocktrans %}Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, and Wakeel, an AI marketing manager.{% endblocktrans %}{% endblock %}
+{% block meta_description %}{% blocktrans %}Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, Banan Store for online selling, and Wakeel, an AI marketing manager.{% endblocktrans %}{% endblock %}
 
 {% block content %}
 
@@ -10,7 +10,7 @@
   <div class="container">
     <div class="breadcrumb"><a href="{% url 'core:home' %}">{% trans "Home" %}</a> / {% trans "Products" %}</div>
     <h1>{% trans "Built in-house by Banan" %}</h1>
-    <p style="max-width:640px;">{% blocktrans %}Four live platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo.{% endblocktrans %}</p>
+    <p style="max-width:640px;">{% blocktrans %}Five platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo.{% endblocktrans %}</p>
     <div class="products-intro-badges">
       <div>{% icon 'sparkle' size=16 %} {% trans "Built and run by our own team" %}</div>
       <div>{% icon 'globe' size=16 %} {% trans "Bilingual, Arabic-first interfaces" %}</div>
@@ -74,10 +74,41 @@
 
       {% include 'core/_banan_platform_card.html' with tags=True %}
 
+      {% include 'core/_banan_store_card.html' with tags=True %}
+
       {% include 'core/_wakeel_card.html' with tags=True %}
     </div>
   </div>
 </section>
+
+{% if projects %}
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <div class="eyebrow" style="justify-content:center;">{% trans "Selected work" %}</div>
+      <h2>{% trans "Other projects we built" %}</h2>
+      <p>{% trans "Websites and platforms we designed, built and launched for clients and for public use." %}</p>
+    </div>
+    <div class="projects-grid">
+      {% for project in projects %}
+      <a href="{% url 'core:project_detail' project.slug %}" class="project-card reveal">
+        <div class="project-card-media">
+          {% if project.image %}
+          <img src="{{ project.image.url }}" alt="{{ project.title }}" loading="lazy">
+          {% endif %}
+        </div>
+        <div class="project-card-overlay">
+          {% if project.service %}<span class="project-card-tag">{{ project.service.name }}</span>{% endif %}
+          <h3>{{ project.title }}</h3>
+          <p>{{ project.summary }}</p>
+          <span class="project-card-link">{% trans "View project" %} {% icon 'arrow' size=16 %}</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <section class="section section--dark" style="padding-top:0;">
   <div class="container">

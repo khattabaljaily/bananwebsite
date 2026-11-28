@@ -23,14 +23,18 @@ def set_language_redirect(request, lang_code):
     return response
 
 
+# Projects that are shown as in-house products (own card and page), so they are left out of the projects list.
+PRODUCT_SLUGS = ('banan-ims', 'banan-store')
+
+
 class HomeView(TemplateView):
     template_name = 'core/home.html'
 
     def get_context_data(self, **kwargs):
         ctx = super().get_context_data(**kwargs)
         ctx['services'] = Service.objects.filter(is_active=True)[:6]
-        # Banan IMS has its own dedicated product page, not a "Work" case study.
-        ctx['featured_projects'] = Project.objects.filter(is_featured=True).exclude(slug='banan-ims')[:3]
+        # Banan IMS and Banan Store have their own product pages, they are not case studies.
+        ctx['featured_projects'] = Project.objects.filter(is_featured=True).exclude(slug__in=PRODUCT_SLUGS)[:3]
         return ctx
 
 
@@ -54,8 +58,18 @@ class BananPlatformProductView(TemplateView):
     template_name = 'core/product_banan_platform.html'
 
 
+class BananStoreProductView(TemplateView):
+    template_name = 'core/product_banan_store.html'
+
+
 class ProductsIndexView(TemplateView):
     template_name = 'core/products.html'
+
+    def get_context_data(self, **kwargs):
+        ctx = super().get_context_data(**kwargs)
+        # The former "Our work" projects now live here, under the in-house products.
+        ctx['projects'] = Project.objects.exclude(slug__in=PRODUCT_SLUGS)
+        return ctx
 
 
 class ServiceListView(ListView):
@@ -79,16 +93,6 @@ class ServiceDetailView(DetailView):
         ctx = super().get_context_data(**kwargs)
         ctx['related_projects'] = self.object.projects.all()[:6]
         return ctx
-
-
-class PortfolioListView(ListView):
-    model = Project
-    template_name = 'core/portfolio.html'
-    context_object_name = 'projects'
-
-    def get_queryset(self):
-        # Banan IMS has its own dedicated product page, not a "Work" case study.
-        return Project.objects.exclude(slug='banan-ims')
 
 
 class PortfolioDetailView(DetailView):

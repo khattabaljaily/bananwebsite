@@ -1,0 +1,27 @@
+{% load i18n static core_extras %}
+<div class="product-card product-card--store reveal">
+  <div class="product-card-media browser-mock">
+    <div class="browser-chrome">
+      <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+      <div class="browser-url">bananstore.online</div>
+    </div>
+    <div class="product-card-media-crop">
+      <img src="{% static 'images/products/banan-store/home.png' %}" alt="{% trans 'Banan Store home page' %}">
+    </div>
+  </div>
+  <div class="product-card-body">
+    <span class="product-card-badge">{% icon 'store' size=14 %} {% trans "Online store" %}</span>
+    <h3>{% trans "Banan Store" %}</h3>
+    <p>{% trans "An online store with a full catalog, a cart, coupons and secure checkout — cash on delivery or card — and a dashboard to run it all." %}</p>
+    {% if tags %}
+    <ul class="product-card-tags">
+      <li>{% trans "New and used products" %}</li>
+      <li>{% trans "Cash on delivery or card" %}</li>
+      <li>{% trans "Store dashboard" %}</li>
+    </ul>
+    {% endif %}
+    <div class="product-card-actions">
+      <a href="{% url 'core:product_banan_store' %}" class="btn btn-primary{% if not tags %} magnetic{% endif %}">{% trans "Explore Banan Store" %} {% icon 'arrow' size=18 %}</a>
+    </div>
+  </div>
+</div>

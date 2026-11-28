@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+{% load static i18n core_extras %}
+
+{% block title %}{% trans "Banan Store" %} — {% trans "Online store" %} — {{ COMPANY_NAME }}{% endblock %}
+{% block meta_description %}{% blocktrans %}Banan Store is our in-house online store — a full product catalog, cart, coupons, secure checkout with cash on delivery or card, order tracking and returns, and a dashboard to run the store.{% endblocktrans %}{% endblock %}
+
+{% block content %}
+
+<section class="product-hero">
+  <div class="container product-hero-grid">
+    <div>
+      <div class="product-badge-row">
+        <span class="product-badge">{% icon 'sparkle' size=14 %} {% trans "Built in-house by Banan" %}</span>
+        <span class="product-badge">{% icon 'store' size=14 %} {% trans "Opening soon" %}</span>
+      </div>
+      <h1>{% blocktrans %}An online store built end to end — meet <em>Banan Store</em>{% endblocktrans %}</h1>
+      <p class="product-hero-lead">{% blocktrans %}A full catalog with categories and search, a cart with coupons, secure checkout with cash on delivery or card, order tracking and returns — and a dashboard to manage the products, orders, customers and offers.{% endblocktrans %}</p>
+      <div class="product-hero-actions">
+        <a href="{% url 'core:contact' %}" class="btn btn-primary">{% trans "Talk to our team" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:products' %}" class="btn btn-outline">{% trans "All products" %}</a>
+      </div>
+    </div>
+
+    <div class="hero-visual-wrap reveal">
+      <div class="browser-mock">
+        <div class="browser-chrome">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <div class="browser-url">bananstore.online</div>
+        </div>
+        <img src="{% static 'images/products/banan-store/home.png' %}" alt="{% trans 'Banan Store home page' %}">
+      </div>
+      <div class="floating-chip floating-chip--top">
+        <div class="card-icon">{% icon 'wallet' size=16 %}</div>
+        <div><strong>{% trans "QAR" %}</strong><span>{% trans "prices in Qatari riyals" %}</span></div>
+      </div>
+      <div class="floating-chip floating-chip--bottom">
+        <div class="card-icon">{% icon 'check' size=16 %}</div>
+        <div><strong>{% trans "Secure checkout" %}</strong><span>{% trans "cash on delivery or card" %}</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <div class="eyebrow" style="justify-content:center;">{% trans "For shoppers" %}</div>
+      <h2>{% trans "A simple way to find and buy" %}</h2>
+      <p>{% trans "Everything a customer expects from a modern online store." %}</p>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'box' size=26 %}</div>
+        <h3>{% trans "A full catalog" %}</h3>
+        <p>{% trans "Categories, search and product pages with photos, variants, new or used condition and warranty details." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'cart' size=26 %}</div>
+        <h3>{% trans "Cart and coupons" %}</h3>
+        <p>{% trans "Add to the cart, apply a coupon code, and check out in a few steps." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'wallet' size=26 %}</div>
+        <h3>{% trans "Cash on delivery or card" %}</h3>
+        <p>{% trans "Pay when the order arrives, or pay by card on a secure hosted payment page." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'sparkle' size=26 %}</div>
+        <h3>{% trans "Wishlist and reviews" %}</h3>
+        <p>{% trans "Save products for later, read reviews, and ask to be told when an item is back in stock." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'register' size=26 %}</div>
+        <h3>{% trans "Orders, invoices and returns" %}</h3>
+        <p>{% trans "Follow every order, open the invoice, and request a return from the order page." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'lock' size=26 %}</div>
+        <h3>{% trans "Protected accounts" %}</h3>
+        <p>{% trans "Customer accounts with password reset and optional two-step verification." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <div class="eyebrow" style="justify-content:center;">{% trans "For the store owner" %}</div>
+      <h2>{% trans "A dashboard to run the whole store" %}</h2>
+      <p>{% trans "Manage the catalog, the orders and the offers from one place." %}</p>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'chart' size=26 %}</div>
+        <h3>{% trans "Analytics and reports" %}</h3>
+        <p>{% trans "Sales, visits and stock value reports to see how the store is doing." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'box' size=26 %}</div>
+        <h3>{% trans "Products and categories" %}</h3>
+        <p>{% trans "Add products with images and variants, set prices, mark bestsellers and manage stock." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'register' size=26 %}</div>
+        <h3>{% trans "Orders and returns" %}</h3>
+        <p>{% trans "Review and process orders, return requests and customer reviews." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'users' size=26 %}</div>
+        <h3>{% trans "Customers and team" %}</h3>
+        <p>{% trans "See your customers and give each team member the access they need." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'sparkle' size=26 %}</div>
+        <h3>{% trans "Coupons and banners" %}</h3>
+        <p>{% trans "Create discount coupons and place advertising banners on the home page, cart and checkout." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'shield' size=26 %}</div>
+        <h3>{% trans "Launch when you are ready" %}</h3>
+        <p>{% trans "A coming-soon switch keeps the store closed to visitors until you open it." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>{% trans "Want an online store like this?" %}</h2>
+        <p>{% trans "We build and host stores like Banan Store for other businesses too — tell us what you sell." %}</p>
+      </div>
+      <div class="actions">
+        <a href="{% url 'core:contact' %}" class="btn btn-primary">{% trans "Contact us" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:products' %}" class="btn btn-outline">{% trans "All products" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

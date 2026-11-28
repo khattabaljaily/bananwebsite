@@ -140,9 +140,7 @@ COMPANY_PHONE_TEL = '+97433933700'
 COMPANY_EMAIL = 'info@banantechnology.com'
 COMPANY_ADDRESS = _('Office 17, Floor 1, Building 57, Street 250, Zone 45, Doha, Qatar')
 
-# Toggle to show/hide the "Work" (portfolio) nav link once case studies are ready.
-# The /portfolio/ page and URLs stay live either way — this only hides the nav entry.
-SHOW_WORK_NAV = True
+# "Our work" was merged into the Products page; /portfolio/ redirects there and the project pages stay under /portfolio/<slug>/.
 
 # Toggle to show/hide the "Products" nav link (Banan IMS and future in-house products).
 SHOW_PRODUCTS_NAV = True

@@ -2670,3 +2670,211 @@ msgstr "أربع منصات حيّة نصمّمها ونبنيها ونديره�
 #: templates/core/product_banan_platform.html
 msgid "Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, and Wakeel, an AI marketing manager."
 msgstr "منتجاتنا الخاصة بنظام SaaS: بنان IMS للمخزون والمبيعات، وبنان BCMS لإدارة مراكز التجميل والسبا، ومنصة بنان لأدوات الذكاء الاصطناعي، ووكيل مدير التسويق بالذكاء الاصطناعي."
+
+#: templates/core/product_banan_store.html
+msgid "Banan Store"
+msgstr "بنان ستور"
+
+#: templates/core/product_banan_store.html
+msgid "An online store with a full catalog, a cart, coupons and secure checkout — cash on delivery or card — and a dashboard to run it all."
+msgstr "متجر إلكتروني بكتالوج كامل وسلة وكوبونات ودفع آمن — عند الاستلام أو بالبطاقة — ولوحة تحكم لإدارته كله."
+
+#: templates/core/product_banan_store.html
+msgid "New and used products"
+msgstr "منتجات جديدة ومستعملة"
+
+#: templates/core/product_banan_store.html
+msgid "Cash on delivery or card"
+msgstr "الدفع عند الاستلام أو بالبطاقة"
+
+#: templates/core/product_banan_store.html
+msgid "Store dashboard"
+msgstr "لوحة تحكم المتجر"
+
+#: templates/core/product_banan_store.html
+msgid "Explore Banan Store"
+msgstr "استكشف بنان ستور"
+
+#: templates/core/product_banan_store.html
+msgid "Banan Store home page"
+msgstr "الصفحة الرئيسية لبنان ستور"
+
+#: templates/core/product_banan_store.html
+msgid "Opening soon"
+msgstr "يفتح قريباً"
+
+#: templates/core/product_banan_store.html
+msgid "All products"
+msgstr "كل المنتجات"
+
+#: templates/core/product_banan_store.html
+msgid "prices in Qatari riyals"
+msgstr "الأسعار بالريال القطري"
+
+#: templates/core/product_banan_store.html
+msgid "Secure checkout"
+msgstr "دفع آمن"
+
+#: templates/core/product_banan_store.html
+msgid "cash on delivery or card"
+msgstr "عند الاستلام أو بالبطاقة"
+
+#: templates/core/product_banan_store.html
+msgid "For shoppers"
+msgstr "للمتسوّقين"
+
+#: templates/core/product_banan_store.html
+msgid "A simple way to find and buy"
+msgstr "طريقة سهلة لتجد وتشتري"
+
+#: templates/core/product_banan_store.html
+msgid "Everything a customer expects from a modern online store."
+msgstr "كل ما يتوقعه العميل من متجر إلكتروني حديث."
+
+#: templates/core/product_banan_store.html
+msgid "A full catalog"
+msgstr "كتالوج كامل"
+
+#: templates/core/product_banan_store.html
+msgid "Categories, search and product pages with photos, variants, new or used condition and warranty details."
+msgstr "تصنيفات وبحث وصفحات منتجات بصور وخيارات وحالة المنتج (جديد أو مستعمل) وتفاصيل الضمان."
+
+#: templates/core/product_banan_store.html
+msgid "Cart and coupons"
+msgstr "السلة والكوبونات"
+
+#: templates/core/product_banan_store.html
+msgid "Add to the cart, apply a coupon code, and check out in a few steps."
+msgstr "أضف إلى السلة، وطبّق رمز الكوبون، وأتمم الطلب في خطوات قليلة."
+
+#: templates/core/product_banan_store.html
+msgid "Pay when the order arrives, or pay by card on a secure hosted payment page."
+msgstr "ادفع عند وصول الطلب، أو بالبطاقة عبر صفحة دفع آمنة."
+
+#: templates/core/product_banan_store.html
+msgid "Wishlist and reviews"
+msgstr "المفضلة والتقييمات"
+
+#: templates/core/product_banan_store.html
+msgid "Save products for later, read reviews, and ask to be told when an item is back in stock."
+msgstr "احفظ المنتجات لوقت لاحق، واقرأ التقييمات، واطلب أن يُخبَرك المتجر عند عودة منتج إلى المخزون."
+
+#: templates/core/product_banan_store.html
+msgid "Orders, invoices and returns"
+msgstr "الطلبات والفواتير والإرجاع"
+
+#: templates/core/product_banan_store.html
+msgid "Follow every order, open the invoice, and request a return from the order page."
+msgstr "تابع كل طلب، وافتح الفاتورة، واطلب الإرجاع من صفحة الطلب."
+
+#: templates/core/product_banan_store.html
+msgid "Protected accounts"
+msgstr "حسابات محمية"
+
+#: templates/core/product_banan_store.html
+msgid "Customer accounts with password reset and optional two-step verification."
+msgstr "حسابات للعملاء مع استعادة كلمة المرور والتحقق بخطوتين الاختياري."
+
+#: templates/core/product_banan_store.html
+msgid "For the store owner"
+msgstr "لصاحب المتجر"
+
+#: templates/core/product_banan_store.html
+msgid "A dashboard to run the whole store"
+msgstr "لوحة تحكم لإدارة المتجر كله"
+
+#: templates/core/product_banan_store.html
+msgid "Manage the catalog, the orders and the offers from one place."
+msgstr "أدر الكتالوج والطلبات والعروض من مكان واحد."
+
+#: templates/core/product_banan_store.html
+msgid "Analytics and reports"
+msgstr "التحليلات والتقارير"
+
+#: templates/core/product_banan_store.html
+msgid "Sales, visits and stock value reports to see how the store is doing."
+msgstr "تقارير المبيعات والزيارات وقيمة المخزون لتعرف كيف يسير المتجر."
+
+#: templates/core/product_banan_store.html
+msgid "Products and categories"
+msgstr "المنتجات والتصنيفات"
+
+#: templates/core/product_banan_store.html
+msgid "Add products with images and variants, set prices, mark bestsellers and manage stock."
+msgstr "أضف المنتجات بصورها وخياراتها، وحدّد الأسعار، وميّز الأكثر مبيعاً، وأدر المخزون."
+
+#: templates/core/product_banan_store.html
+msgid "Orders and returns"
+msgstr "الطلبات والإرجاع"
+
+#: templates/core/product_banan_store.html
+msgid "Review and process orders, return requests and customer reviews."
+msgstr "راجع الطلبات وطلبات الإرجاع وتقييمات العملاء وعالجها."
+
+#: templates/core/product_banan_store.html
+msgid "Customers and team"
+msgstr "العملاء والفريق"
+
+#: templates/core/product_banan_store.html
+msgid "See your customers and give each team member the access they need."
+msgstr "اطّلع على عملائك وامنح كل عضو في الفريق الصلاحيات التي يحتاجها."
+
+#: templates/core/product_banan_store.html
+msgid "Coupons and banners"
+msgstr "الكوبونات واللافتات"
+
+#: templates/core/product_banan_store.html
+msgid "Create discount coupons and place advertising banners on the home page, cart and checkout."
+msgstr "أنشئ كوبونات الخصم وضع لافتات إعلانية في الصفحة الرئيسية والسلة وصفحة إتمام الطلب."
+
+#: templates/core/product_banan_store.html
+msgid "Launch when you are ready"
+msgstr "أطلقه عندما تكون جاهزاً"
+
+#: templates/core/product_banan_store.html
+msgid "A coming-soon switch keeps the store closed to visitors until you open it."
+msgstr "مفتاح «قريباً» يُبقي المتجر مغلقاً أمام الزوار حتى تفتحه."
+
+#: templates/core/product_banan_store.html
+msgid "Want an online store like this?"
+msgstr "تريد متجراً إلكترونياً مثل هذا؟"
+
+#: templates/core/product_banan_store.html
+msgid "We build and host stores like Banan Store for other businesses too — tell us what you sell."
+msgstr "نبني ونستضيف متاجر مثل بنان ستور لأعمال أخرى أيضاً — أخبرنا ماذا تبيع."
+
+#: templates/core/product_banan_store.html
+msgid "Banan Store is our in-house online store — a full product catalog, cart, coupons, secure checkout with cash on delivery or card, order tracking and returns, and a dashboard to run the store."
+msgstr "بنان ستور هو متجرنا الإلكتروني الخاص — كتالوج منتجات كامل وسلة وكوبونات ودفع آمن عند الاستلام أو بالبطاقة، وتتبّع للطلبات والإرجاع، ولوحة تحكم لإدارة المتجر."
+
+#: templates/core/product_banan_store.html
+msgid "An online store built end to end — meet <em>Banan Store</em>"
+msgstr "متجر إلكتروني مبني من الألف إلى الياء — تعرّف على <em>بنان ستور</em>"
+
+#: templates/core/product_banan_store.html
+msgid "A full catalog with categories and search, a cart with coupons, secure checkout with cash on delivery or card, order tracking and returns — and a dashboard to manage the products, orders, customers and offers."
+msgstr "كتالوج كامل بتصنيفات وبحث، وسلة بكوبونات، ودفع آمن عند الاستلام أو بالبطاقة، وتتبّع للطلبات والإرجاع — ولوحة تحكم لإدارة المنتجات والطلبات والعملاء والعروض."
+
+#: templates/core/product_banan_store.html
+msgid "Other projects we built"
+msgstr "مشاريع أخرى نفّذناها"
+
+#: templates/core/product_banan_store.html
+msgid "Websites and platforms we designed, built and launched for clients and for public use."
+msgstr "مواقع ومنصات صمّمناها وبنيناها وأطلقناها للعملاء وللاستخدام العام."
+
+#: templates/core/product_banan_store.html
+msgid "Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, Banan Store for online selling, and Wakeel, an AI marketing manager."
+msgstr "منتجاتنا الخاصة بنظام SaaS: بنان IMS للمخزون والمبيعات، وبنان BCMS لإدارة مراكز التجميل والسبا، ومنصة بنان لأدوات الذكاء الاصطناعي، وبنان ستور للبيع الإلكتروني، ووكيل مدير التسويق بالذكاء الاصطناعي."
+
+#: templates/core/product_banan_store.html
+msgid "Five platforms we design, build and run ourselves — pick a product to explore its screens, modules and a live demo."
+msgstr "خمس منصات نصمّمها ونبنيها ونديرها بأنفسنا — اختر منتجاً لتستكشف شاشاته ووحداته ونسخته التجريبية."
+
+#: templates/core/product_banan_store.html
+msgid "Five platforms we design, build and operate ourselves — proof of what we build for clients too."
+msgstr "خمس منصات نصمّمها ونبنيها ونديرها بأنفسنا، وهي دليل على ما نبنيه لعملائنا أيضاً."
+
+#: templates/core/product_banan_store.html
+msgid "View all products"
+msgstr "عرض كل المنتجات"
