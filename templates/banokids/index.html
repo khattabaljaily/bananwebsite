@@ -1,0 +1,54 @@
+{% load static %}<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BanoKids — تعلّم الحاسوب باللعب</title>
+<meta name="description" content="BanoKids: لعبة تعلّم الأطفال الحاسوب بالمغامرة. عوالم وتحديات ومرشدان يتكلمان بالعربية الفصحى. بلا إعلانات وبلا حسابات.">
+<link rel="icon" href="{% static 'banokids/img/icon.png' %}"><link rel="stylesheet" href="{% static 'banokids/style.css' %}">
+</head>
+<body>
+<header><div class="wrap">
+  <img src="{% static 'banokids/img/logo-dark.png' %}" alt="BanoKids">
+  <nav><a href="#features"><span class="ar">المزايا</span><span class="en">Features</span></a>
+  <a href="#safe"><span class="ar">الأمان</span><span class="en">Safety</span></a>
+  <a href="/banokids/privacy/"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
+  <button class="lang" id="lang">English</button></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1><span class="ar">تعلّم الحاسوب… باللعب</span><span class="en">Learn computers by playing</span></h1>
+  <p><span class="ar">مغامرة في مدينة تضيء بالنجوم. يتعلّم طفلك أجزاء الحاسوب والملفات والكتابة والأمان، مع مرشدَين يتحدثان بالعربية الفصحى.</span>
+     <span class="en">An adventure in a city that lights up with stars. Your child learns computer parts, files, typing and safety, guided by two friendly heroes who speak Modern Standard Arabic.</span></p>
+  <span class="btn off"><span class="ar">قريباً على Google Play</span><span class="en">Coming soon to Google Play</span></span>
+  <div class="kids"><img src="{% static 'banokids/img/omar.webp' %}" alt="Omar"><img src="{% static 'banokids/img/yousef.webp' %}" alt="Yousef"></div>
+</div></div>
+
+<section id="features"><div class="wrap">
+  <h2><span class="ar">ماذا يتعلّم الطفل؟</span><span class="en">What does your child learn?</span></h2>
+  <div class="grid">
+    <div class="card"><b><span class="ar">ثمانية عوالم</span><span class="en">Eight worlds</span></b><span class="ar">من أجزاء الحاسوب إلى الملفات والمستندات والوسائط والبريد والأمان والبحث والبرمجة.</span><span class="en">From computer parts to files, documents, media, mail, safety, search and programming.</span></div>
+    <div class="card"><b><span class="ar">ألعاب متنوعة</span><span class="en">Varied games</span></b><span class="ar">فرز، وصل، بالونات، بطاقات ذاكرة، ومحرر نصوص حقيقي صغير.</span><span class="en">Sorting, connecting, balloons, memory cards and a real little text editor.</span></div>
+    <div class="card"><b><span class="ar">تحدّي الزعيم</span><span class="en">Boss challenge</span></b><span class="ar">في آخر كل عالم زعيم شرير يُهزم بالإجابات الصحيحة.</span><span class="en">Every world ends with a villain who is beaten by right answers.</span></div>
+    <div class="card"><b><span class="ar">مرشدان بصوت حقيقي</span><span class="en">Real voices</span></b><span class="ar">عمر ويوسف يرشدان الطفل بتسجيلات صوتية بالفصحى.</span><span class="en">Omar and Yousef guide your child with recorded Modern Standard Arabic voices.</span></div>
+    <div class="card"><b><span class="ar">يتكيّف مع مستواه</span><span class="en">Adapts to your child</span></b><span class="ar">يُعيد ما أخطأ فيه ويتخطى ما أتقنه، دون إرسال أي بيانات.</span><span class="en">It brings back what was missed and moves on from what was mastered, without sending any data.</span></div>
+    <div class="card"><b><span class="ar">حرّية الاختيار</span><span class="en">Free to choose</span></b><span class="ar">كل العوالم مفتوحة، ويكمل الطفل من حيث توقف.</span><span class="en">Every world is open, and your child resumes where they stopped.</span></div>
+  </div>
+</div></section>
+
+<section class="safe" id="safe"><div class="wrap">
+  <h2><span class="ar">آمن لطفلك</span><span class="en">Safe for your child</span></h2>
+  <div class="grid">
+    <div class="card"><b><span class="ar">بلا إعلانات</span><span class="en">No ads</span></b><span class="ar">لا إعلانات ولا روابط خارجية.</span><span class="en">No ads and no outside links.</span></div>
+    <div class="card"><b><span class="ar">بلا حسابات</span><span class="en">No accounts</span></b><span class="ar">لا تسجيل ولا بريد ولا اسم.</span><span class="en">No sign-up, email or name.</span></div>
+    <div class="card"><b><span class="ar">بلا إنترنت</span><span class="en">Works offline</span></b><span class="ar">التقدّم يبقى على الجهاز فقط.</span><span class="en">Progress stays on the device.</span></div>
+    <div class="card"><b><span class="ar">بلا دردشة</span><span class="en">No chat</span></b><span class="ar">لا تواصل مع غرباء.</span><span class="en">No contact with strangers.</span></div>
+  </div>
+  <p style="margin-top:24px"><a href="/banokids/privacy/" style="color:var(--amber)"><span class="ar">اقرأ سياسة الخصوصية ←</span><span class="en">Read the privacy policy →</span></a></p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>Banan Technology</b> — <span class="ar">بنان لتقنية المعلومات</span><span class="en">Banan Information Technology</span></p>
+  <p><a href="mailto:info@banantechnology.com">info@banantechnology.com</a> · <a href="https://banantechnology.com">banantechnology.com</a></p>
+</div></footer>
+<script src="{% static 'banokids/lang.js' %}"></script>
+</body></html>

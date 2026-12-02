@@ -3,12 +3,16 @@ from django.conf.urls.i18n import i18n_patterns
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import include, path
+from django.views.generic import TemplateView
 
 from core.views import set_language_redirect
 
 urlpatterns = [
     path('i18n/', include('django.conf.urls.i18n')),
     path('set-language/<str:lang_code>/', set_language_redirect, name='set_language_redirect'),
+    # BanoKids (Android app): landing page and privacy policy, one stable URL for Google Play (both languages inside).
+    path('banokids/', TemplateView.as_view(template_name='banokids/index.html'), name='banokids'),
+    path('banokids/privacy/', TemplateView.as_view(template_name='banokids/privacy.html'), name='banokids_privacy'),
 ]
 
 urlpatterns += i18n_patterns(
