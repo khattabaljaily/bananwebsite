@@ -13,6 +13,8 @@ urlpatterns = [
     # BanoKids (Android app): landing page and privacy policy, one stable URL for Google Play (both languages inside).
     path('banokids/', TemplateView.as_view(template_name='banokids/index.html'), name='banokids'),
     path('banokids/privacy/', TemplateView.as_view(template_name='banokids/privacy.html'), name='banokids_privacy'),
+    # One More Turn (Android game): privacy policy for Google Play, one stable URL (both languages inside).
+    path('onemoreturn/privacy/', TemplateView.as_view(template_name='onemoreturn/privacy.html'), name='onemoreturn_privacy'),
 ]
 
 urlpatterns += i18n_patterns(
