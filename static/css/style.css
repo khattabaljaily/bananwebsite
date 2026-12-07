@@ -1291,3 +1291,33 @@ body.cursor-ready .cursor-dot, body.cursor-ready .cursor-ring { opacity: 1; }
 /* Misfound: coral accent from its own brand */
 .product-card--misfound { --gold: #e0624b; --amber: #ff8a73; }
 .product-card--misfound .product-card-badge { background: rgba(224,98,75,0.12); border-color: rgba(224,98,75,0.3); color: var(--gold); }
+
+/* Banan Auto, Banan Touch and BanoKids cards */
+.product-card--auto { --gold: #d97f06; --amber: #ffa32b; }
+.product-card--auto .product-card-badge { background: rgba(217,127,6,0.12); border-color: rgba(217,127,6,0.3); color: var(--gold); }
+.product-card--touch { --gold: #d4557f; --amber: #e887a8; }
+.product-card--touch .product-card-badge { background: rgba(212,85,127,0.14); border-color: rgba(212,85,127,0.4); color: var(--gold); }
+.product-card--kids { --gold: #1479c9; --amber: #3fa9f5; }
+.product-card--kids .product-card-badge { background: rgba(20,121,201,0.12); border-color: rgba(20,121,201,0.3); color: var(--gold); }
+.product-card-media-crop img.crop-center { object-position: center; }
+.kids-art { height: 224px; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; gap: 14px; background: linear-gradient(160deg, #0d1b3d, #1c3f7c); }
+.kids-art img { height: 82%; width: auto; min-width: 0; object-fit: contain; }
+.kids-art img.kids-art-logo { height: 76px; width: 76px; border-radius: 18px; align-self: center; box-shadow: 0 14px 30px -8px rgba(0,0,0,.5); }
+
+/* Banan Auto and Banan Touch product pages */
+.app-page--auto { --gold: #d97f06; --gold-dark: #a85f00; }
+.app-page--touch { --gold: #8c1d40; --gold-dark: #6d1431; }
+.app-page--touch .btn-primary { color: #fff; }
+.app-hero { padding: calc(var(--nav-h) + 80px) 0 64px; background: linear-gradient(180deg, #fbfaf8, #f1ece6); }
+.app-hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 52px; align-items: center; }
+.app-hero h1 { font-size: clamp(30px, 4.2vw, 48px); color: #17142e; margin-bottom: 16px; }
+.app-lead { font-size: 17px; color: #4b4863; max-width: 520px; margin-bottom: 26px; }
+.app-badge { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; margin-bottom: 20px; border: 1px solid var(--gold); color: var(--gold-dark); font-weight: 700; font-size: 12.5px; }
+.app-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+.app-hero .btn-outline-dark { color: #17142e; border-color: #cfc8c0; }
+.app-visual img { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: var(--shadow-lg); }
+@media (max-width: 980px) {
+  .app-hero-grid { grid-template-columns: 1fr; text-align: center; }
+  .app-actions { justify-content: center; }
+  .app-lead { margin-inline: auto; }
+}

@@ -1,0 +1,25 @@
+{% load i18n static core_extras %}
+<div class="product-card product-card--kids reveal">
+  <div class="product-card-media">
+    <div class="kids-art">
+      <img src="{% static 'banokids/img/omar.webp' %}" alt="">
+      <img class="kids-art-logo" src="{% static 'banokids/img/icon.png' %}" alt="BanoKids">
+      <img src="{% static 'banokids/img/yousef.webp' %}" alt="">
+    </div>
+  </div>
+  <div class="product-card-body">
+    <span class="product-card-badge">{% icon 'sparkle' size=14 %} {% trans "Educational app for children" %}</span>
+    <h3>{% trans "BanoKids" %}</h3>
+    <p>{% trans "An adventure game that teaches children how to use a computer. Free, with no ads and no accounts." %}</p>
+    {% if tags %}
+    <ul class="product-card-tags">
+      <li>{% trans "Free on Google Play" %}</li>
+      <li>{% trans "No ads" %}</li>
+      <li>{% trans "Works offline" %}</li>
+    </ul>
+    {% endif %}
+    <div class="product-card-actions">
+      <a href="{% url 'banokids' %}{% get_current_language as LANG %}?lang={{ LANG }}" class="btn btn-primary{% if not tags %} magnetic{% endif %}">{% trans "Explore BanoKids" %} {% icon 'arrow' size=18 %}</a>
+    </div>
+  </div>
+</div>

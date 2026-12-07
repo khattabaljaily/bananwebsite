@@ -3046,3 +3046,189 @@ msgstr "عرض كل المنصات"
 #: templates/core/product_misfound.html
 msgid "All platforms"
 msgstr "كل المنصات"
+
+msgid "Banan Auto"
+msgstr "بنان أوتو"
+
+msgid "Banan Touch"
+msgstr "بنان تتش"
+
+msgid "BanoKids"
+msgstr "BanoKids"
+
+msgid "Banan Touch home page"
+msgstr "الصفحة الرئيسية لبنان تتش"
+
+msgid "Car workshop management"
+msgstr "إدارة ورش السيارات"
+
+msgid "A complete system that runs a car workshop from the moment a car arrives until it is delivered — and it is packed with features."
+msgstr "نظام متكامل يدير ورشة السيارات من لحظة استلام السيارة حتى تسليمها، وهو غني بالمزايا."
+
+msgid "Packed with features"
+msgstr "مليء بالمزايا"
+
+msgid "Any device"
+msgstr "على أي جهاز"
+
+msgid "Explore Banan Auto"
+msgstr "اكتشف بنان أوتو"
+
+msgid "Mobile phone shops"
+msgstr "محلات الجوالات"
+
+msgid "Your shop in your pocket: sales, used phones, repairs, stock and accounts for mobile phone shops."
+msgstr "محلك في جيبك: البيع والمستعمل والصيانة والمخزون والحسابات لمحلات الجوالات."
+
+msgid "Sales and repairs"
+msgstr "البيع والصيانة"
+
+msgid "Stock by IMEI"
+msgstr "مخزون برقم IMEI"
+
+msgid "30-day free trial"
+msgstr "تجربة مجانية 30 يومًا"
+
+msgid "Explore Banan Touch"
+msgstr "اكتشف بنان تتش"
+
+msgid "Educational app for children"
+msgstr "تطبيق تعليمي للأطفال"
+
+msgid "An adventure game that teaches children how to use a computer. Free, with no ads and no accounts."
+msgstr "لعبة مغامرات تعلّم الأطفال استخدام الحاسوب. مجانية، بلا إعلانات ولا حسابات."
+
+msgid "Free on Google Play"
+msgstr "مجاني على Google Play"
+
+msgid "No ads"
+msgstr "بلا إعلانات"
+
+msgid "Works offline"
+msgstr "يعمل بلا إنترنت"
+
+msgid "Explore BanoKids"
+msgstr "اكتشف BanoKids"
+
+msgid "Platforms and apps we design, build and operate ourselves — proof of what we build for clients too."
+msgstr "منصات وتطبيقات نصممها ونبنيها ونشغّلها بأنفسنا، وهي دليل على ما نبنيه لعملائنا أيضًا."
+
+msgid "Platforms and apps we design, build and run ourselves — pick a product to explore it."
+msgstr "منصات وتطبيقات نصممها ونبنيها ونديرها بأنفسنا، اختر منتجًا لتتعرف عليه."
+
+msgid "Banan Auto is a complete car workshop management system, in Arabic and English, packed with features from car intake to delivery."
+msgstr "بنان أوتو نظام متكامل لإدارة ورش السيارات بالعربية والإنجليزية، غني بالمزايا من استلام السيارة حتى تسليمها."
+
+msgid "Your whole workshop in one system"
+msgstr "ورشتك كلها في نظام واحد"
+
+msgid "From the moment a car arrives until it is delivered, Banan Auto keeps your workshop organised — with far more inside than a page can show."
+msgstr "من لحظة وصول السيارة حتى تسليمها، ينظّم بنان أوتو ورشتك، وفيه أكثر بكثير مما تتسع له صفحة."
+
+msgid "Open Banan Auto"
+msgstr "افتح بنان أوتو"
+
+msgid "What you get"
+msgstr "ماذا تكسب"
+
+msgid "Organised work"
+msgstr "عمل منظّم"
+
+msgid "Every car and every job is followed clearly from start to finish."
+msgstr "كل سيارة وكل عمل متابَع بوضوح من البداية إلى النهاية."
+
+msgid "Happier customers"
+msgstr "عملاء أكثر رضا"
+
+msgid "Your customers stay informed and trust your workshop more."
+msgstr "يبقى عملاؤك على اطلاع وتزداد ثقتهم بورشتك."
+
+msgid "Clear numbers"
+msgstr "أرقام واضحة"
+
+msgid "You know how your workshop is doing, whenever you need to."
+msgstr "تعرف وضع ورشتك متى ما احتجت."
+
+msgid "We keep the best of Banan Auto for the live demo. Contact us and see it for yourself."
+msgstr "نترك أفضل ما في بنان أوتو للعرض المباشر. تواصل معنا وشاهده بنفسك."
+
+msgid "Built for car workshops"
+msgstr "مصمم لورش السيارات"
+
+msgid "Continuously improved"
+msgstr "يتطور باستمرار"
+
+msgid "Want to see what it can do?"
+msgstr "تريد أن ترى ما يستطيعه؟"
+
+msgid "Book a live demo with our team."
+msgstr "احجز عرضًا مباشرًا مع فريقنا."
+
+msgid "Banan Touch runs a mobile phone shop: sales, used phone buying, repairs, stock, accounts and reports, in Arabic and English."
+msgstr "بنان تتش يدير محل الجوالات: البيع وشراء المستعمل والصيانة والمخزون والحسابات والتقارير، بالعربية والإنجليزية."
+
+msgid "Your shop in your pocket"
+msgstr "محلك في جيبك"
+
+msgid "Sales, used phones, repairs, stock, accounts and reports in one simple screen your staff understand from the first day."
+msgstr "بيع وشراء مستعمل وصيانة ومخزون وحسابات وتقارير، في شاشة بسيطة يفهمها الموظف من أول يوم."
+
+msgid "Try it free for 30 days"
+msgstr "جرّبه 30 يومًا مجانًا"
+
+msgid "Everything a phone shop needs"
+msgstr "كل ما يحتاجه محل الجوالات"
+
+msgid "Sell in seconds"
+msgstr "بيع في ثوانٍ"
+
+msgid "Scan the barcode or type the last IMEI digits, then send the invoice on WhatsApp."
+msgstr "امسح الباركود أو اكتب آخر أرقام IMEI، وأرسل الفاتورة عبر واتساب."
+
+msgid "Buy used phones safely"
+msgstr "شراء المستعمل بأمان"
+
+msgid "Keep the seller’s ID, device photos, ownership declaration and a verifiable contract."
+msgstr "صورة بطاقة البائع وصور الجهاز وإقرار الملكية وعقد برمز تحقق، محفوظة لك."
+
+msgid "Organised repairs"
+msgstr "صيانة منظمة"
+
+msgid "Intake, parts and status for every device, and the customer follows it from the receipt."
+msgstr "استلام وقطع غيار وحالة لكل جهاز، والعميل يتابع جهازه من رمز في إيصاله."
+
+msgid "Accurate stock"
+msgstr "مخزون دقيق"
+
+msgid "Every phone by its number and accessories by quantity, with low-stock alerts."
+msgstr "كل جهاز برقمه، والإكسسوارات بكمياتها، وتنبيه عند النقص."
+
+msgid "Clear money"
+msgstr "أموالك واضحة"
+
+msgid "Cash, bank, expenses, debts, supplier balances and day closing."
+msgstr "الصندوق والبنك والمصروفات والديون وديون المورّدين وإغلاق اليوم."
+
+msgid "Know your profit"
+msgstr "تعرف ربحك"
+
+msgid "Daily and monthly profit by type, with a daily summary you can send yourself."
+msgstr "ربح اليوم والشهر حسب النوع، وملخص يومي ترسله لنفسك."
+
+msgid "One plan, all features"
+msgstr "خطة واحدة بكل المزايا"
+
+msgid "Start with a free 30-day trial."
+msgstr "ابدأ بتجربة مجانية 30 يومًا."
+
+msgid "Made for phone shops in Qatar"
+msgstr "مصمم لمحلات الجوالات في قطر"
+
+msgid "Ready to organise your shop?"
+msgstr "جاهز لتنظيم محلك؟"
+
+msgid "Create your shop account and try Banan Touch."
+msgstr "أنشئ حساب محلك وجرّب بنان تتش."
+
+msgid "Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, Banan Store for online selling, Misfound for lost and found, Wakeel, an AI marketing manager, Banan Auto for car workshops, Banan Touch for mobile phone shops and the BanoKids app for children."
+msgstr "منتجاتنا: بنان IMS للمخزون والمبيعات، وبنان BCMS لمراكز التجميل، ومنصة بنان، ومتجر بنان، ومسفاوند للمفقودات، ووكيل للتسويق، وبنان أوتو لورش السيارات، وبنان تتش لمحلات الجوالات، وتطبيق BanoKids للأطفال."

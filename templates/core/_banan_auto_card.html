@@ -1,0 +1,27 @@
+{% load i18n static core_extras %}
+<div class="product-card product-card--auto reveal">
+  <div class="product-card-media browser-mock">
+    <div class="browser-chrome">
+      <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+      <div class="browser-url">bananauto.online</div>
+    </div>
+    <div class="product-card-media-crop">
+      <img class="crop-center" src="{% static 'images/products/banan-auto/car.webp' %}" alt="{% trans 'Banan Auto' %}">
+    </div>
+  </div>
+  <div class="product-card-body">
+    <span class="product-card-badge">{% icon 'devices' size=14 %} {% trans "Car workshop management" %}</span>
+    <h3>{% trans "Banan Auto" %}</h3>
+    <p>{% trans "A complete system that runs a car workshop from the moment a car arrives until it is delivered — and it is packed with features." %}</p>
+    {% if tags %}
+    <ul class="product-card-tags">
+      <li>{% trans "Packed with features" %}</li>
+      <li>{% trans "Arabic and English" %}</li>
+      <li>{% trans "Any device" %}</li>
+    </ul>
+    {% endif %}
+    <div class="product-card-actions">
+      <a href="{% url 'core:product_banan_auto' %}" class="btn btn-primary{% if not tags %} magnetic{% endif %}">{% trans "Explore Banan Auto" %} {% icon 'arrow' size=18 %}</a>
+    </div>
+  </div>
+</div>

@@ -16,6 +16,8 @@ urlpatterns = [
     path('portfolio/banan-platform/', views.BananPlatformProductView.as_view(), name='product_banan_platform'),
     path('portfolio/banan-store/', views.BananStoreProductView.as_view(), name='product_banan_store'),
     path('portfolio/misfound/', views.MisfoundProductView.as_view(), name='product_misfound'),
+    path('portfolio/banan-auto/', views.BananAutoProductView.as_view(), name='product_banan_auto'),
+    path('portfolio/banan-touch/', views.BananTouchProductView.as_view(), name='product_banan_touch'),
     path('platforms/', views.PlatformsIndexView.as_view(), name='platforms'),
     # the section used to be called Products: the old address leads to the new one
     path('products/', RedirectView.as_view(pattern_name='core:platforms', permanent=True)),

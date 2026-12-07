@@ -62,6 +62,14 @@ class BananStoreProductView(TemplateView):
     template_name = 'core/product_banan_store.html'
 
 
+class BananAutoProductView(TemplateView):
+    template_name = 'core/product_banan_auto.html'
+
+
+class BananTouchProductView(TemplateView):
+    template_name = 'core/product_banan_touch.html'
+
+
 class MisfoundProductView(TemplateView):
     template_name = 'core/product_misfound.html'
 

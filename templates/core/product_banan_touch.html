@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% load static i18n core_extras %}
+
+{% block title %}{% trans "Banan Touch" %} — {% trans "Mobile phone shops" %} — {{ COMPANY_NAME }}{% endblock %}
+{% block meta_description %}{% trans "Banan Touch runs a mobile phone shop: sales, used phone buying, repairs, stock, accounts and reports, in Arabic and English." %}{% endblock %}
+
+{% block content %}
+<div class="app-page app-page--touch">
+
+<section class="app-hero">
+  <div class="container app-hero-grid">
+    <div>
+      <span class="app-badge">{% icon 'sparkle' size=14 %} {% trans "Built in-house by Banan" %}</span>
+      <h1>{% trans "Your shop in your pocket" %}</h1>
+      <p class="app-lead">{% trans "Sales, used phones, repairs, stock, accounts and reports in one simple screen your staff understand from the first day." %}</p>
+      <div class="app-actions">
+        <a href="https://banantouch.online" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Try it free for 30 days" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:contact' %}" class="btn btn-outline-dark">{% trans "Talk to our team" %}</a>
+      </div>
+    </div>
+    <div class="app-visual reveal">
+      {% get_current_language as LANG %}{% if LANG == 'ar' %}<img src="{% static 'images/products/banan-touch/home-ar.webp' %}" alt="{% trans 'Banan Touch home page' %}">{% else %}<img src="{% static 'images/products/banan-touch/home-en.webp' %}" alt="{% trans 'Banan Touch home page' %}">{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2>{% trans "Everything a phone shop needs" %}</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'cart' size=26 %}</div>
+        <h3>{% trans "Sell in seconds" %}</h3>
+        <p>{% trans "Scan the barcode or type the last IMEI digits, then send the invoice on WhatsApp." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'shield' size=26 %}</div>
+        <h3>{% trans "Buy used phones safely" %}</h3>
+        <p>{% trans "Keep the seller’s ID, device photos, ownership declaration and a verifiable contract." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'support' size=26 %}</div>
+        <h3>{% trans "Organised repairs" %}</h3>
+        <p>{% trans "Intake, parts and status for every device, and the customer follows it from the receipt." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'box' size=26 %}</div>
+        <h3>{% trans "Accurate stock" %}</h3>
+        <p>{% trans "Every phone by its number and accessories by quantity, with low-stock alerts." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'wallet' size=26 %}</div>
+        <h3>{% trans "Clear money" %}</h3>
+        <p>{% trans "Cash, bank, expenses, debts, supplier balances and day closing." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'chart' size=26 %}</div>
+        <h3>{% trans "Know your profit" %}</h3>
+        <p>{% trans "Daily and monthly profit by type, with a daily summary you can send yourself." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2>{% trans "One plan, all features" %}</h2>
+      <p>{% trans "Start with a free 30-day trial." %}</p>
+    </div>
+    <div class="chip-row reveal" style="justify-content:center;">
+      <span class="chip">{% trans "Arabic and English" %}</span>
+      <span class="chip">{% trans "Works on any device" %}</span>
+      <span class="chip">{% trans "Made for phone shops in Qatar" %}</span>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>{% trans "Ready to organise your shop?" %}</h2>
+        <p>{% trans "Create your shop account and try Banan Touch." %}</p>
+      </div>
+      <div class="actions">
+        <a href="https://banantouch.online" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Try it free for 30 days" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:contact' %}" class="btn btn-outline">{% trans "Contact us" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+{% endblock %}

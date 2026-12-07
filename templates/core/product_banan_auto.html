@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% load static i18n core_extras %}
+
+{% block title %}{% trans "Banan Auto" %} — {% trans "Car workshop management" %} — {{ COMPANY_NAME }}{% endblock %}
+{% block meta_description %}{% trans "Banan Auto is a complete car workshop management system, in Arabic and English, packed with features from car intake to delivery." %}{% endblock %}
+
+{% block content %}
+<div class="app-page app-page--auto">
+
+<section class="app-hero">
+  <div class="container app-hero-grid">
+    <div>
+      <span class="app-badge">{% icon 'sparkle' size=14 %} {% trans "Built in-house by Banan" %}</span>
+      <h1>{% trans "Your whole workshop in one system" %}</h1>
+      <p class="app-lead">{% trans "From the moment a car arrives until it is delivered, Banan Auto keeps your workshop organised — with far more inside than a page can show." %}</p>
+      <div class="app-actions">
+        <a href="https://bananauto.online" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Open Banan Auto" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:contact' %}" class="btn btn-outline-dark">{% trans "Talk to our team" %}</a>
+      </div>
+    </div>
+    <div class="app-visual reveal">
+      <img class="crop-center" src="{% static 'images/products/banan-auto/car.webp' %}" alt="{% trans 'Banan Auto' %}">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2>{% trans "What you get" %}</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'check' size=26 %}</div>
+        <h3>{% trans "Organised work" %}</h3>
+        <p>{% trans "Every car and every job is followed clearly from start to finish." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'users' size=26 %}</div>
+        <h3>{% trans "Happier customers" %}</h3>
+        <p>{% trans "Your customers stay informed and trust your workshop more." %}</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">{% icon 'chart' size=26 %}</div>
+        <h3>{% trans "Clear numbers" %}</h3>
+        <p>{% trans "You know how your workshop is doing, whenever you need to." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2>{% trans "Packed with features" %}</h2>
+      <p>{% trans "We keep the best of Banan Auto for the live demo. Contact us and see it for yourself." %}</p>
+    </div>
+    <div class="chip-row reveal" style="justify-content:center;">
+      <span class="chip">{% trans "Arabic and English" %}</span>
+      <span class="chip">{% trans "Works on any device" %}</span>
+      <span class="chip">{% trans "Built for car workshops" %}</span>
+      <span class="chip">{% trans "Continuously improved" %}</span>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>{% trans "Want to see what it can do?" %}</h2>
+        <p>{% trans "Book a live demo with our team." %}</p>
+      </div>
+      <div class="actions">
+        <a href="https://bananauto.online" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Open Banan Auto" %} {% icon 'arrow' size=18 %}</a>
+        <a href="{% url 'core:contact' %}" class="btn btn-outline">{% trans "Contact us" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+{% endblock %}
