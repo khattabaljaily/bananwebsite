@@ -15,6 +15,8 @@ urlpatterns = [
     path('banokids/privacy/', TemplateView.as_view(template_name='banokids/privacy.html'), name='banokids_privacy'),
     # One More Turn (Android game): privacy policy for Google Play, one stable URL (both languages inside).
     path('onemoreturn/privacy/', TemplateView.as_view(template_name='onemoreturn/privacy.html'), name='onemoreturn_privacy'),
+    # Escape 60 (Android game): privacy policy for Google Play, one stable URL (both languages inside).
+    path('escape60/privacy/', TemplateView.as_view(template_name='escape60/privacy.html'), name='escape60_privacy'),
 ]
 
 urlpatterns += i18n_patterns(
