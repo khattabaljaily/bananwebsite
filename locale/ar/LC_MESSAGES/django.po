@@ -3232,3 +3232,12 @@ msgstr "أنشئ حساب محلك وجرّب بنان تتش."
 
 msgid "Our in-house SaaS products — Banan IMS for inventory & sales, Banan BCMS for beauty and spa center management, Banan Platform for AI tools, Banan Store for online selling, Misfound for lost and found, Wakeel, an AI marketing manager, Banan Auto for car workshops, Banan Touch for mobile phone shops and the BanoKids app for children."
 msgstr "منتجاتنا: بنان IMS للمخزون والمبيعات، وبنان BCMS لمراكز التجميل، ومنصة بنان، ومتجر بنان، ومسفاوند للمفقودات، ووكيل للتسويق، وبنان أوتو لورش السيارات، وبنان تتش لمحلات الجوالات، وتطبيق BanoKids للأطفال."
+
+msgid "Register your shop"
+msgstr "سجّل محلك"
+
+msgid "We review every request and open the account, on a free trial or a subscription."
+msgstr "نراجع كل طلب ونفتح الحساب، بتجربة مجانية أو باشتراك."
+
+msgid "Free trial on approval"
+msgstr "تجربة مجانية بعد الموافقة"
