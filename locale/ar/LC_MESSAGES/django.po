@@ -3236,8 +3236,8 @@ msgstr "منتجاتنا: بنان IMS للمخزون والمبيعات، وب�
 msgid "Register your shop"
 msgstr "سجّل محلك"
 
-msgid "We review every request and open the account, on a free trial or a subscription."
-msgstr "نراجع كل طلب ونفتح الحساب، بتجربة مجانية أو باشتراك."
+msgid "Every request is reviewed, and you get a confirmation once your account is activated."
+msgstr "يُراجَع كل طلب، ويصلك تأكيد عند تفعيل حسابك في أقرب وقت."
 
-msgid "Free trial on approval"
-msgstr "تجربة مجانية بعد الموافقة"
+msgid "Activated after review"
+msgstr "يُفعَّل الحساب بعد المراجعة"
